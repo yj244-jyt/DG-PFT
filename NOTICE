@@ -1,0 +1,28 @@
+DG-PFT — Diffusion-Guided Progressive Focused Transformer
+
+PFT / BasicSR-derived implementation
+  Upstream: https://github.com/CVL-UESTC/PFT-SR
+  Source revision: 3f832e6e150ba927a7741d893d3aa4a7114e9b01
+  PFT authors: Wei Long, Xingyu Zhou, Leheng Zhang, Shuhang Gu
+  BasicSR: https://github.com/XPixelGroup/BasicSR
+  Copyright 2018–2022 BasicSR Authors
+  License: Apache License 2.0 (LICENSE)
+  Local changes include diffusion-reference encoding, windowed cross-attention,
+  reverse attention, paired reference data, corrected sparse backward, and
+  portable training/inference/evaluation entry points.
+
+SinSR runtime and SinSR-derived adapter
+  Upstream: https://github.com/wyf0912/SinSR
+  Source revision: f1735490e980162435391162ddd18c0642327c5b
+  Copyright (c) 2023 Yufei Wang
+  License: CC BY-NC-SA 4.0, with upstream academic-research-use notice
+  See third_party/SinSR/LICENSE.
+  Applies to third_party/SinSR, dg_pft/diffusion_adapter.py, and SinSR-derived
+  adapter training code. SinSR/vq weights retain their upstream terms.
+  Local compatibility changes remove unused sampler IQA dependencies, use
+  image-only inference, and expose differentiable decoder operations.
+  SinSR itself builds on ResShift and latent diffusion components; their
+  existing source-file attribution is retained.
+
+Dataset images retain the rights of their original owners. See docs/DATASETS.md.
+The architecture figure was supplied for this DG-PFT repository.

@@ -1,0 +1,14 @@
+method: fixed_rgb_blend
+diffusion_weights:
+- 0.0
+- 0.05
+- 0.1
+- 0.2
+- 0.3
+- 0.5
+- 1.0
+default_diffusion_weight: 0.1
+formula: (1 - alpha) * pft + alpha * sinsr
+pft_outputs: outputs/pft
+sinsr_outputs: datasets/references
+output: outputs/fixed_blend

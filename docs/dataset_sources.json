@@ -1,0 +1,53 @@
+{
+  "source_note": "Alternative bicubic x4 benchmark mirror; not verified byte-identical to PFT Google Drive TestDataSR.zip. Manga109 not included.",
+  "archives": [
+    {
+      "archive": "datasets/downloads/Set5_HR.tar.gz",
+      "url": "https://huggingface.co/datasets/eugenesiow/Set5/resolve/main/data/Set5_HR.tar.gz",
+      "sha256": "260fc447296333f6c2716bcd65513968c33b666f21a905537ee3330c51a1945b",
+      "count": 5
+    },
+    {
+      "archive": "datasets/downloads/Set5_LR_x4.tar.gz",
+      "url": "https://huggingface.co/datasets/eugenesiow/Set5/resolve/main/data/Set5_LR_x4.tar.gz",
+      "sha256": "a1dc849c67618f6d762348f237142612fe1b966c4b29b3a36382585703cd8ee0",
+      "count": 5
+    },
+    {
+      "archive": "datasets/downloads/Set14_HR.tar.gz",
+      "url": "https://huggingface.co/datasets/eugenesiow/Set14/resolve/main/data/Set14_HR.tar.gz",
+      "sha256": "f9624340e0467734ae5c3f1fc346d2b8a8e2e1319f452f113e5f33b02f225ed3",
+      "count": 14
+    },
+    {
+      "archive": "datasets/downloads/Set14_LR_x4.tar.gz",
+      "url": "https://huggingface.co/datasets/eugenesiow/Set14/resolve/main/data/Set14_LR_x4.tar.gz",
+      "sha256": "b6a13a8df683f73061b5859a5f669813b165e8c9d26bac4884cfaa5f1f6883dd",
+      "count": 14
+    },
+    {
+      "archive": "datasets/downloads/BSD100_HR.tar.gz",
+      "url": "https://huggingface.co/datasets/eugenesiow/BSD100/resolve/main/data/BSD100_HR.tar.gz",
+      "sha256": "333495ccded04a0db52b33361140821ea7e0d8af8dfb54b58df79a00010858d6",
+      "count": 100
+    },
+    {
+      "archive": "datasets/downloads/BSD100_LR_x4.tar.gz",
+      "url": "https://huggingface.co/datasets/eugenesiow/BSD100/resolve/main/data/BSD100_LR_x4.tar.gz",
+      "sha256": "71e47b5326dd6d66486a56900f3b61defc7874cf54a2c36d165d5ada1abcbbea",
+      "count": 100
+    },
+    {
+      "archive": "datasets/downloads/Urban100_HR.tar.gz",
+      "url": "https://huggingface.co/datasets/eugenesiow/Urban100/resolve/main/data/Urban100_HR.tar.gz",
+      "sha256": "25b929945e053de19bf8f575bd0821abab1eac7f5f6c5c7980221d8ed13066c6",
+      "count": 100
+    },
+    {
+      "archive": "datasets/downloads/Urban100_LR_x4.tar.gz",
+      "url": "https://huggingface.co/datasets/eugenesiow/Urban100/resolve/main/data/Urban100_LR_x4.tar.gz",
+      "sha256": "87f1ffd25247f3e6e9033c3ca1c60ab9fb2d66aeff782bb16fd5b7b7b3d3ac9e",
+      "count": 100
+    }
+  ]
+}

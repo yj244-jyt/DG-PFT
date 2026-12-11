@@ -1,0 +1,83 @@
+{
+  "status": "completed_for_available_four_datasets",
+  "missing_dataset": "Manga109",
+  "paired_images": 219,
+  "saved_sr_images": 438,
+  "protocol": "EMA; full-image RGB; crop 4 on all four metrics; uint8 BGR-to-Y PSNR/SSIM; continuous RGB LPIPS-Alex and MAE [0,1]",
+  "results": {
+    "DG-PFT 50K": {
+      "Set5": {
+        "count": 5,
+        "psnr": 32.221542,
+        "ssim": 0.894421,
+        "lpips": 0.169931,
+        "ori_mae": 0.018789
+      },
+      "Set14": {
+        "count": 14,
+        "psnr": 27.455717,
+        "ssim": 0.751363,
+        "lpips": 0.288433,
+        "ori_mae": 0.035588
+      },
+      "B100": {
+        "count": 100,
+        "psnr": 26.349831,
+        "ssim": 0.711602,
+        "lpips": 0.376865,
+        "ori_mae": 0.036413
+      },
+      "Urban100": {
+        "count": 100,
+        "psnr": 26.297575,
+        "ssim": 0.791339,
+        "lpips": 0.231479,
+        "ori_mae": 0.037156
+      },
+      "all_219": {
+        "count": 219,
+        "psnr": 26.530723,
+        "ssim": 0.754727,
+        "lpips": 0.300101,
+        "ori_mae": 0.036297
+      }
+    },
+    "PFT-light 50K": {
+      "Set5": {
+        "count": 5,
+        "psnr": 32.18082,
+        "ssim": 0.893962,
+        "lpips": 0.169757,
+        "ori_mae": 0.018821
+      },
+      "Set14": {
+        "count": 14,
+        "psnr": 27.455061,
+        "ssim": 0.751099,
+        "lpips": 0.289441,
+        "ori_mae": 0.035634
+      },
+      "B100": {
+        "count": 100,
+        "psnr": 26.335687,
+        "ssim": 0.710933,
+        "lpips": 0.379204,
+        "ori_mae": 0.036479
+      },
+      "Urban100": {
+        "count": 100,
+        "psnr": 26.229805,
+        "ssim": 0.788934,
+        "lpips": 0.235183,
+        "ori_mae": 0.037423
+      },
+      "all_219": {
+        "count": 219,
+        "psnr": 26.492348,
+        "ssim": 0.753296,
+        "lpips": 0.302921,
+        "ori_mae": 0.036453
+      }
+    }
+  }
+}

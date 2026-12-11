@@ -1,0 +1,22 @@
+name: pft_image_guided_diffusion
+reference_mode: image
+reference_channels: 48
+gamma_init: 0.5
+window_size: 8
+heads: 4
+batch_size: 8
+total_iter: 50000
+seed: 12345
+lr_crop: 64
+learning_rate: 0.0001
+milestones:
+- 30000
+- 45000
+lr_gamma: 0.5
+gradient_clip: 1.0
+pft_checkpoint: checkpoints/pft_x4_50k.pth
+sinsr_checkpoint: checkpoints/SinSR_v2.pth
+train_lr: datasets/DIV2K/DIV2K_train_LR_bicubic/X4
+train_hr: datasets/DIV2K/DIV2K_train_HR
+loss: L1 on RGB [-1,1]
+output: experiments/pft_image_guided_diffusion

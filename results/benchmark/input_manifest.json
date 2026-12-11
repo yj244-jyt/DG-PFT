@@ -1,0 +1,2638 @@
+{
+  "datasets": {
+    "Set5": 5,
+    "Set14": 14,
+    "B100": 100,
+    "Urban100": 100
+  },
+  "records": [
+    {
+      "dataset": "Set5",
+      "name": "baby.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set5/x4/baby.png",
+      "gt": "datasets/TestDataSR/HR/Set5/x4/baby.png",
+      "reference": "datasets/references/Set5/baby.png",
+      "hashes": {
+        "lr": "86f6e1b97fd198336b33474103f43c4cb8963566b4aff34c0421e7ebeac644f3",
+        "gt": "cb85956d68f708a1030c790d143cbcd108f5ac5988d3349180cdcb54dd80597d",
+        "reference": "589ec63f54ef1a47583bbc46d3e25a8377cb8b68d44ee2b06f3b7e2f691ed76b"
+      }
+    },
+    {
+      "dataset": "Set5",
+      "name": "bird.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set5/x4/bird.png",
+      "gt": "datasets/TestDataSR/HR/Set5/x4/bird.png",
+      "reference": "datasets/references/Set5/bird.png",
+      "hashes": {
+        "lr": "2c17d5eaca516650fc3993af9cd61ea8d3e1c777d1a7fe9b0407c3d928b24286",
+        "gt": "5dcf863f7c3802e68fbb0fca2ec351052a1f97a4db613e510dbd105cee9a6a32",
+        "reference": "6838e87d24db82c874115d550d970ad5bf23f5046d7f76ae93ca076a1c2dee4e"
+      }
+    },
+    {
+      "dataset": "Set5",
+      "name": "butterfly.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set5/x4/butterfly.png",
+      "gt": "datasets/TestDataSR/HR/Set5/x4/butterfly.png",
+      "reference": "datasets/references/Set5/butterfly.png",
+      "hashes": {
+        "lr": "5f70e1e1e7e9bef23ff8d35e57dab5fa07cc08c8b5bb85fa3a15aa8550bfb2e0",
+        "gt": "487d841c9dbc46c7ab496c319ec1f13268de7ea7e02f94ae18781ca86a5abd0d",
+        "reference": "ef495a53557842bd52ffef0b1cba5e5b58cefd9fa5fee5b04e509aeb29ec94a3"
+      }
+    },
+    {
+      "dataset": "Set5",
+      "name": "head.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set5/x4/head.png",
+      "gt": "datasets/TestDataSR/HR/Set5/x4/head.png",
+      "reference": "datasets/references/Set5/head.png",
+      "hashes": {
+        "lr": "ef22055522c8828298bb3c9e03343394f2fbf9eb916131c5d0e6948fa4cf23a4",
+        "gt": "f524c1ce41641c1cf269a20c4dfbe965e07e471d609abc19dfadfb71037cc873",
+        "reference": "e465de214424b820b0de2509ae47a4c56f83b8d01d5155ba764149234852fd0c"
+      }
+    },
+    {
+      "dataset": "Set5",
+      "name": "woman.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set5/x4/woman.png",
+      "gt": "datasets/TestDataSR/HR/Set5/x4/woman.png",
+      "reference": "datasets/references/Set5/woman.png",
+      "hashes": {
+        "lr": "43b8bf9622734a7201a07f7f8764afeeb9b90e20639043aaa9a89055d7a610c6",
+        "gt": "f276625a222b9ce18d18d86e1ec603fea50427b7c0a2927b3750b1bb86a07b83",
+        "reference": "c13644dd6c81c4770926b536561bb699dbc8c7e2fd30dd141e586b858d7668a0"
+      }
+    },
+    {
+      "dataset": "Set14",
+      "name": "baboon.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set14/x4/baboon.png",
+      "gt": "datasets/TestDataSR/HR/Set14/x4/baboon.png",
+      "reference": "datasets/references/Set14/baboon.png",
+      "hashes": {
+        "lr": "a843b84fcaadf8c7b2969c196b271592ebfe44547cc02203133801aa91a332f3",
+        "gt": "bf6fb300762bcbe1340098b4309c179b2007c3bb81b7afde18c38a3ae70ac8a9",
+        "reference": "bcb465859ccc468f2a529f11daa5e241c53cdce7ced11f860fa12444cc0b38cf"
+      }
+    },
+    {
+      "dataset": "Set14",
+      "name": "barbara.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set14/x4/barbara.png",
+      "gt": "datasets/TestDataSR/HR/Set14/x4/barbara.png",
+      "reference": "datasets/references/Set14/barbara.png",
+      "hashes": {
+        "lr": "d5fbfd366bcd57cccec7b984f5f05145cdc4e9bcebeb564aecd80ba2c27fb897",
+        "gt": "1ea77fe82564b55230d7c2439bef5738d18a4624280e263be48484c002b6280b",
+        "reference": "c5cc711bd3eed64426314923ad98446db1d8103c203030a2f32ff93127a094dd"
+      }
+    },
+    {
+      "dataset": "Set14",
+      "name": "bridge.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set14/x4/bridge.png",
+      "gt": "datasets/TestDataSR/HR/Set14/x4/bridge.png",
+      "reference": "datasets/references/Set14/bridge.png",
+      "hashes": {
+        "lr": "516ac6b625a80ea56d9a04769b3469984d35c1bb9ee6948876b7201943a8d961",
+        "gt": "c0eb089ad3dacfa96ee79d9c112216265b36aaba205e06f80846b03b21884a53",
+        "reference": "e468e30464d50f6a466a6125cd3639f95e985fb37517954029ad512ce87fc0b6"
+      }
+    },
+    {
+      "dataset": "Set14",
+      "name": "coastguard.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set14/x4/coastguard.png",
+      "gt": "datasets/TestDataSR/HR/Set14/x4/coastguard.png",
+      "reference": "datasets/references/Set14/coastguard.png",
+      "hashes": {
+        "lr": "8e60776500aefa6613446e57205fb33306632d8053b9bfaef9c216350c8fe44d",
+        "gt": "fc6c2acd5ca2116f37b1b38c0c2908ce64e2e414086fb43349c246d410669da6",
+        "reference": "52b40044802a1c9f561ebcb6601a56b3fd39ac817249cca25f2757742fccea8b"
+      }
+    },
+    {
+      "dataset": "Set14",
+      "name": "comic.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set14/x4/comic.png",
+      "gt": "datasets/TestDataSR/HR/Set14/x4/comic.png",
+      "reference": "datasets/references/Set14/comic.png",
+      "hashes": {
+        "lr": "90182e806af15d67bbba1e86bc75bd8ebf17151aa4bdeacbe33ea76d38f09c84",
+        "gt": "49ccc5e33deff33992b929b07549d803f176e01bf9f41b73de6b15437bc2280d",
+        "reference": "fa3669d37ab5d38ed1bc00cc43931ca51e4408dc5371f602853f921140d91172"
+      }
+    },
+    {
+      "dataset": "Set14",
+      "name": "face.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set14/x4/face.png",
+      "gt": "datasets/TestDataSR/HR/Set14/x4/face.png",
+      "reference": "datasets/references/Set14/face.png",
+      "hashes": {
+        "lr": "6cb7ea1ba9a7b07a8e6eb2ffe2c4d80f2e83ad9e38f61f968bde8fa229d9fb4b",
+        "gt": "5cc7a1c5c013b46a7ab4850cb709974d26971550106375a36fd641c725bce9aa",
+        "reference": "a097f86826eda71c3d38038f5fc178a990e6f10f0671e07f8149f0509dff515e"
+      }
+    },
+    {
+      "dataset": "Set14",
+      "name": "flowers.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set14/x4/flowers.png",
+      "gt": "datasets/TestDataSR/HR/Set14/x4/flowers.png",
+      "reference": "datasets/references/Set14/flowers.png",
+      "hashes": {
+        "lr": "88613d1b56b9c8f1058188ea448b373c4e9fe10971af3fcabec10240f3a36659",
+        "gt": "609e9fc9ffd6c9689c6200a11e057c19e6e4ec5d385fe0d6eb59a7b24f327894",
+        "reference": "99f7ed82659576946ea4c494cbd521449ab3785a892ee43b536d074856a4a872"
+      }
+    },
+    {
+      "dataset": "Set14",
+      "name": "foreman.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set14/x4/foreman.png",
+      "gt": "datasets/TestDataSR/HR/Set14/x4/foreman.png",
+      "reference": "datasets/references/Set14/foreman.png",
+      "hashes": {
+        "lr": "29e4902a3515d08f8a122ef6ee1a45ea9e0ea5199cbdbe3bdb41fc07c07a4779",
+        "gt": "af4ad4771fd2def0a09ba0011e67225f10ad1590e85b48aab4f6820fa932b1ed",
+        "reference": "7b8f7a10df31b5f90465aa382d9d22fa7a335eb5a72e9453d1847732e5240445"
+      }
+    },
+    {
+      "dataset": "Set14",
+      "name": "lenna.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set14/x4/lenna.png",
+      "gt": "datasets/TestDataSR/HR/Set14/x4/lenna.png",
+      "reference": "datasets/references/Set14/lenna.png",
+      "hashes": {
+        "lr": "3ffaaf91acd54de5d9b05b2466247cd7af8bc839d144b8a72896dee04e24bbaa",
+        "gt": "72d70a7a5051c6193f02b03decb6c7b1d336abe2d024f441a2384acaee84af55",
+        "reference": "1aab27235a73d8944b9267af1eaa78e0b156b5b1f99967b9424fbeed36deed13"
+      }
+    },
+    {
+      "dataset": "Set14",
+      "name": "man.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set14/x4/man.png",
+      "gt": "datasets/TestDataSR/HR/Set14/x4/man.png",
+      "reference": "datasets/references/Set14/man.png",
+      "hashes": {
+        "lr": "f95e64f2a377269fe254549eb6c86dd3dd94bf14e1fa9b7c764712c6d85cf5d5",
+        "gt": "ba7a7e45f690a542fc32fdefe1e04e0128d1cdf8c3817c1ee7b0300961636bfe",
+        "reference": "ce6895400a78a25a6c9c46aee12150749dba9ac182137329dd8d79b67a398e9d"
+      }
+    },
+    {
+      "dataset": "Set14",
+      "name": "monarch.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set14/x4/monarch.png",
+      "gt": "datasets/TestDataSR/HR/Set14/x4/monarch.png",
+      "reference": "datasets/references/Set14/monarch.png",
+      "hashes": {
+        "lr": "bca682aa3e726bb296a748e0b9bdd4d5fc8809dcd1b180c371b535d5c6c0f708",
+        "gt": "ed96187293a37c931250d137553928e1a9a63e31296b82a4968dde63683bb101",
+        "reference": "1ebac140723ab07a92dd4af81054b456b7f2715c1234aab89aaf37392454a56e"
+      }
+    },
+    {
+      "dataset": "Set14",
+      "name": "pepper.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set14/x4/pepper.png",
+      "gt": "datasets/TestDataSR/HR/Set14/x4/pepper.png",
+      "reference": "datasets/references/Set14/pepper.png",
+      "hashes": {
+        "lr": "ad5f565721071068db1790cdcd8f963d49ff7e958bd79bcd11b2d4cc4f53cee9",
+        "gt": "46339a09e2ae31d2f0513642607586a00d82feaf48dc3cc770e42be5684a11a9",
+        "reference": "e053e0561e21cad08a3bb6ce9dd5b12ba871ec934a4bb5db020416b78e28f67f"
+      }
+    },
+    {
+      "dataset": "Set14",
+      "name": "ppt3.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set14/x4/ppt3.png",
+      "gt": "datasets/TestDataSR/HR/Set14/x4/ppt3.png",
+      "reference": "datasets/references/Set14/ppt3.png",
+      "hashes": {
+        "lr": "4ac10e3028d566b633a2c93bb4da210bdb8c3ab44e53b3f6c66a95d609ed4154",
+        "gt": "a9276fa3f7fbd4257ccede14d1004f836c10fcc2bac174b2428f43fe899b8f9d",
+        "reference": "ede4998704db86d8b0c1c62ed93fcfd8bd87d9ecc4e7330260c5751bac9326f3"
+      }
+    },
+    {
+      "dataset": "Set14",
+      "name": "zebra.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Set14/x4/zebra.png",
+      "gt": "datasets/TestDataSR/HR/Set14/x4/zebra.png",
+      "reference": "datasets/references/Set14/zebra.png",
+      "hashes": {
+        "lr": "13f78451a3f227eeeee3709cb4d13e41947cf118012208e1d07857ce71b27ddf",
+        "gt": "af146347f19b1ab9f1da26113a88505d600e2dcb84bf91bb8e2013691e79bcc7",
+        "reference": "33d4eddb0d513c305e069f759295f5328411363e47569044a09a93ea893de2a3"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "101085.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/101085.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/101085.png",
+      "reference": "datasets/references/B100/101085.png",
+      "hashes": {
+        "lr": "b649c0676737ddb68da720718935e50c09f27ca9c44e5ae5bba7e3f6b1a4bddc",
+        "gt": "d2eac549a80ef5a013a47e155d5505a4c06730fb16ecf78a27e05636ec648399",
+        "reference": "47d1cabf96bd0fa5bd9cf0ef09450a3f1fc0b9064a5b2c51f8e9d6bb8c99a605"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "101087.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/101087.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/101087.png",
+      "reference": "datasets/references/B100/101087.png",
+      "hashes": {
+        "lr": "ba57926f108d67120f3dc0725ae1269c7b98b7d6f3bf8f9001884ea170a6e379",
+        "gt": "1ac7094d57c9bc5e8a56965b5ab2d242cde70c80bfb1e76e76d46a1313cb415e",
+        "reference": "0936dede4c864ef889684e588ea28946b26908bf1fe9f7fbd3421f00428bd891"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "102061.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/102061.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/102061.png",
+      "reference": "datasets/references/B100/102061.png",
+      "hashes": {
+        "lr": "978df14efc3ae276f2d5ec1b1bb60f88a32054dc97f2d96fa94182ee9d96e55b",
+        "gt": "0393500a5a02f471476cee9e34183d028efc9c296e915da14f538af818f045c2",
+        "reference": "948aa5e9fe3e800065f3223d9b46ac944d90d8aca8cee35478a38999e20a2a05"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "103070.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/103070.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/103070.png",
+      "reference": "datasets/references/B100/103070.png",
+      "hashes": {
+        "lr": "f1ea475beb57d8d863580a76230fe21b752423e15eddda83a4d1f99379f5a5fe",
+        "gt": "d5d7af4cae419d6b20f726e6f7b2e227cc9e2f3e656935c0d2043c118ccabf55",
+        "reference": "ffcde7021be789acc4b05499e4dc709a949e0d2d7965663c2f8db4a81a36caca"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "105025.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/105025.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/105025.png",
+      "reference": "datasets/references/B100/105025.png",
+      "hashes": {
+        "lr": "eb314c28abe73bd522a9bd02e660dd11be137975ab4613ef50d2966e87c23af8",
+        "gt": "9014426012557ba77cfc5480f58f3327441a1a626ca4974c0229b98e621c14e6",
+        "reference": "47cfa664525b942c37eb701b347266cd1e563f6242ba213dac2ac373725c9289"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "106024.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/106024.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/106024.png",
+      "reference": "datasets/references/B100/106024.png",
+      "hashes": {
+        "lr": "e2914ca30d0b2fee86762b0a100b4b5db428ffadb8b0ee26388fff7147679c45",
+        "gt": "8ab1fd15eca80c60be91bc068294497345b85b0c8ddbc392ff4b92530897005e",
+        "reference": "c376234ee44763655012290ab1299d39ceccdc468bee65bb9c76312d17066ddc"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "108005.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/108005.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/108005.png",
+      "reference": "datasets/references/B100/108005.png",
+      "hashes": {
+        "lr": "019e244480626649daf85134f5a2a93cd02ce5686bb76244bb52ca4a8609e4d9",
+        "gt": "971f2d4965bece16699e40bff5ecc5d77b615af3bcac20bce3df8ce35ce22ab8",
+        "reference": "b24e257d26a7498d2a1a48ed58101f30cf3d7573086bc1fc73a36db9a0eb948f"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "108070.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/108070.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/108070.png",
+      "reference": "datasets/references/B100/108070.png",
+      "hashes": {
+        "lr": "c21fff4fa8a10840256abc172d71f00b2912973f0f3140fa7decc2486754e0b6",
+        "gt": "bb1d30a464497ae0bdc47944a45e9d38e687b1b36e2f7c0fcbd0cd66fdcca3d0",
+        "reference": "b6a26fcbb176fe2df37148a4054d0aefb421780c46937007925f637fa970fc04"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "108082.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/108082.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/108082.png",
+      "reference": "datasets/references/B100/108082.png",
+      "hashes": {
+        "lr": "451eeee47789dac32d04299dc76f4aed468725ff458cee66404f6c05ac8362af",
+        "gt": "4f0889cdf52c5e87877d71225c1d1229dde313a5713c30139fc68762fe311299",
+        "reference": "9a7398206d0e23a436c309653c3d3e58d037252454a8330ee6643acbb2bef942"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "109053.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/109053.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/109053.png",
+      "reference": "datasets/references/B100/109053.png",
+      "hashes": {
+        "lr": "2313d1944333503ee0229a12578015da69fada13de08b09de8ab701ded39ccab",
+        "gt": "4bdc5a0ad463fbc8ba55ac5c23f30f0d947660c58e65b15bc982f05b8796602f",
+        "reference": "25a64e722662df81ddfd4d76dc00aea0fa4c5e06cdf5b3b4394dd3f1cd090a65"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "119082.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/119082.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/119082.png",
+      "reference": "datasets/references/B100/119082.png",
+      "hashes": {
+        "lr": "381ee8e50923db5bf2c64699621f86c09e7b926d14f1abf5f0f8c8e4ac4157c1",
+        "gt": "d6f591adc7c5c43e5c515efb817d8a4896f35cb7bec99d4a2cd66726a1b27b1d",
+        "reference": "2c1f9af51ce1c826991e52c7b194a39c02a8d442adfa0b566f6d8c0a22c94bcc"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "12084.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/12084.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/12084.png",
+      "reference": "datasets/references/B100/12084.png",
+      "hashes": {
+        "lr": "8f176bf28859b1326dcd42d9340562ea1327429067bbe976191879f88c50d0dc",
+        "gt": "15de9212c4c7c6472e645a6961463ec808fe401cb4dc8c3da33e9f2124618952",
+        "reference": "1b54cdbbab5a5934c1ea306afb9fb67c935b9bbde7aaef7ad1aa82f113d572de"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "123074.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/123074.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/123074.png",
+      "reference": "datasets/references/B100/123074.png",
+      "hashes": {
+        "lr": "29c3025b9438e6f91fe49f78e4dc5155216bab686cad62de4684cdb0b1a24fa0",
+        "gt": "1773ac71b6cfcf53a244a647e14253063c27a508db644cdc544234b69a5f40d9",
+        "reference": "60fd4f5dc4b3327bf5bbbf08518e9ab3b07e7aa6c6a1ff6016bcd1c7d2e74d53"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "126007.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/126007.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/126007.png",
+      "reference": "datasets/references/B100/126007.png",
+      "hashes": {
+        "lr": "7f2b330ab4b9d60187c0a5fa486977969dd3f94b00f9e881d84d3633c94a95cd",
+        "gt": "396fac5fa651eef33115fb3a3d5d48ae62f13b71aa58479dab9aa8c0cad80859",
+        "reference": "902aefd802256f3e67cbfc80f9b4c1bd1f2ce74a7039f213a112405c333ad4c2"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "130026.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/130026.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/130026.png",
+      "reference": "datasets/references/B100/130026.png",
+      "hashes": {
+        "lr": "8274120d7a92ea895ad453c53c55129037d4100ed6587d1e7890acd7633cf2a2",
+        "gt": "7f77285eadd5bc20479b4e6ff1ef85c82b5abb6b3c519b24790819a47b41e1f7",
+        "reference": "1f0166f4de40c399176402872ae5659d33427ee728cfd6ca9b42c70730f557d4"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "134035.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/134035.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/134035.png",
+      "reference": "datasets/references/B100/134035.png",
+      "hashes": {
+        "lr": "7b5162dd37a9ff19a84cd3101827d7719eb6e0e215ca65bec0c3e76e735c25ee",
+        "gt": "2fc0c6ced02cedcadd10c40bfb59e16f96db39d7fded38c31150fa476ae39dce",
+        "reference": "55efa86fff7e738bf3741b3ed4ebe0cd55123c0bc771476c47f168084736bfb5"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "14037.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/14037.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/14037.png",
+      "reference": "datasets/references/B100/14037.png",
+      "hashes": {
+        "lr": "e95e280cd92db8212b05c081ebb546cd9daa2d2446da39d7f28f1d2c8cc080be",
+        "gt": "fe6601accc31b6bc7266eb7fcccfecffbb93e00e672dfcc3a2370c3db5e36c5c",
+        "reference": "8eb8e8d98ad5ff4e5e4c03bb077aca5c3db2f1f9e729c586035c27e529b64ed4"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "143090.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/143090.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/143090.png",
+      "reference": "datasets/references/B100/143090.png",
+      "hashes": {
+        "lr": "84cd5067ced80b0f147fd4f136fec3ea0d82f4ac18948d3f47c2275389ebfb3a",
+        "gt": "ea9cef04c46d27312a9589ef84368bf00cdffb944e96144df5d9d47a350571b4",
+        "reference": "edc2a63d3687ed1686bbf6806ead9b6cd81e3f3188495eeddfd0f80a96b8931b"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "145086.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/145086.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/145086.png",
+      "reference": "datasets/references/B100/145086.png",
+      "hashes": {
+        "lr": "955c7fac21a6a7bf0d7772cb6b3dabb864895acb88c331af7bbfa64615f2f153",
+        "gt": "9bfa80e56b8c9f01b1c5dab099b72c06a55f7f9cab2efc1e3b6774ee7418107b",
+        "reference": "874e898a830be5431c02bc583700df18029b190cb0a1a6b717abef067eaf1d10"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "147091.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/147091.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/147091.png",
+      "reference": "datasets/references/B100/147091.png",
+      "hashes": {
+        "lr": "7a81b441ded50482a18f684e5775885e042778c94562ca6aaf189e5a9eb19f2f",
+        "gt": "2e44dfcc4c542e354239f59392858ca532be3da65cc2caee03f967e70a7393c1",
+        "reference": "13f001b556a349fbe16a69d319de13009f076b4454da3b7650199364ee2641ef"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "148026.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/148026.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/148026.png",
+      "reference": "datasets/references/B100/148026.png",
+      "hashes": {
+        "lr": "c430dde02208b9c99a4e740b58afccb27a9ba0344a4888b99aac2e0d2833a09a",
+        "gt": "177f099f9dcf170ae97efd21b066f78e9c054c931f935e7db7330b9034c1a6c8",
+        "reference": "448b1e513f8e9bc3e4f722a8f4ced1b6e618c7021459e9b7b1b95a825065c879"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "148089.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/148089.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/148089.png",
+      "reference": "datasets/references/B100/148089.png",
+      "hashes": {
+        "lr": "5bc364516da05b550fad6c6181cd5e09a17280a22b9fc4f5de30e696cd1c08f6",
+        "gt": "f43e1372a5c9acf68ea31c826c9fb23d00bf2da450bf7a48c234b35268719c08",
+        "reference": "29abb6b4fe3e0a6a0f02f8f42648e77220601640e19b87e0c7c74a76b83cc0f2"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "156065.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/156065.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/156065.png",
+      "reference": "datasets/references/B100/156065.png",
+      "hashes": {
+        "lr": "0d69bc7e42707e2c15dfa6bc1f409a561e1c5517644f7b165495a9bf88eaa9ba",
+        "gt": "8a1f44b2e23246eef416aae3ce2889b2cb2a9890503a84f091ead4b5d305e848",
+        "reference": "137adf81bdf4ab94f9e66cb50d763e4f053db093d6db3c23832e6b0741fdfa8b"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "157055.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/157055.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/157055.png",
+      "reference": "datasets/references/B100/157055.png",
+      "hashes": {
+        "lr": "a740b75d7326201ad37d7cf131a6096e217c24c4e848c93f847a6f7f5bf5e804",
+        "gt": "89f18c5a393f9ebbcae436de9ecf83f8f1a571abe47d24cb5b92e723f88223fc",
+        "reference": "9a9843f5607e21b60dfbed27f2e8cfe0131671eae857e04ebe524149d46d2d75"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "159008.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/159008.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/159008.png",
+      "reference": "datasets/references/B100/159008.png",
+      "hashes": {
+        "lr": "53cc945480e66caa55d7963ae7f5b66494b6abbe94315366178c580b3009e686",
+        "gt": "364600e87d13f22390018331bd003b239f82f311eb3087a2b04fc9ed2cbd2d9a",
+        "reference": "dda0ec723bb4eb7034b267daaf7cc8896ccceb5439a38711f598388e7ed1f2fd"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "160068.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/160068.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/160068.png",
+      "reference": "datasets/references/B100/160068.png",
+      "hashes": {
+        "lr": "714a2da5cea0f8c2101a86b7177aa3281b83372be50b782e01e6054136463c2d",
+        "gt": "7395f2829f1e0d2e52304d6695461d1b64a56ec72bbe6378ff9d156bb033cb99",
+        "reference": "7f626329c5da7d9c066aef31b1e336def8dcee8bf1dad7b920d6d9634f9024ac"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "16077.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/16077.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/16077.png",
+      "reference": "datasets/references/B100/16077.png",
+      "hashes": {
+        "lr": "99baedaf5aff038f3521d14feb2f380f2230f56d656e0a028e7cce599d3a23b0",
+        "gt": "0d2392ea552fc88c67bf4713f894782c612be36b684bb73ce671b139193ef15c",
+        "reference": "44a784b017e0a804627176606cb901c318521d1a0be9303dea3112b51bdeca8f"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "163085.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/163085.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/163085.png",
+      "reference": "datasets/references/B100/163085.png",
+      "hashes": {
+        "lr": "573101e644ee0cd4058d2aa83fda0c2876161335fde8ef7397a6d5ece7d44d19",
+        "gt": "a063e26715ec76c750e419b7d3d468d2a7272b280d180be7411f9844cd82b155",
+        "reference": "5460dbba7fefe2764b3266260e8a978ac438740789689bae20cd5d3ea1af2985"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "167062.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/167062.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/167062.png",
+      "reference": "datasets/references/B100/167062.png",
+      "hashes": {
+        "lr": "df80744bd466f40055367c1277c9e33bd76d6c2cc36ed5e6568dff54fd0ca089",
+        "gt": "a299b07480dffb56b13a263fdf55348bb5e66eafbe08ba7ba02e77cb4b535876",
+        "reference": "984d81ed13bca2aa4bcd3e46fcf01d75e37dc7d43e338db36ff7866654403509"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "167083.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/167083.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/167083.png",
+      "reference": "datasets/references/B100/167083.png",
+      "hashes": {
+        "lr": "6642b99d27da1b56c36f38cf3c023329393d7ac327a6189abec9d31e32d946f8",
+        "gt": "16f849c39c5a99247e5c4c31b6fb957ac74e058a4e76210fee31fd5dfd0c8e25",
+        "reference": "bce512c385bf1dc46dfbf99b57d4caaa4e3e7692761fc79f34345909c0000664"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "170057.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/170057.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/170057.png",
+      "reference": "datasets/references/B100/170057.png",
+      "hashes": {
+        "lr": "250b1516119e01f8100b9ee54f5ce809b8781c33c329e71ce823b9eb74a5f51d",
+        "gt": "c1a558c1c9622b8254ed95577e7b1d6ecc886779ae38de2e0bce72f3eed6884d",
+        "reference": "e889a4b7e3ba71289cbbe2cdc5c630fdd95fb323397ed6bf3409d501b26c4a8b"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "175032.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/175032.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/175032.png",
+      "reference": "datasets/references/B100/175032.png",
+      "hashes": {
+        "lr": "eb632bb7864198a2f896c91291317361a7b6d2e6142f712f2cd2d8069ec24633",
+        "gt": "5c89cdbeddefcd46d731ffcccec54560a85c8dea354ffc3a45448a69d476488a",
+        "reference": "2dcc5a552ca40f2c541017c60ed2929e6b282ae74b491fa720a84cb570f336c8"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "175043.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/175043.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/175043.png",
+      "reference": "datasets/references/B100/175043.png",
+      "hashes": {
+        "lr": "cbbce2fefc93ca1c853a005f9934e4457933e0add86052fab0ef78900bb169f8",
+        "gt": "a182475311d1dfcabb04dcc8d66908b9e97ad965eb25b666904cc09590607bc1",
+        "reference": "ad30545e2ce90b6541c602bc902865d50b2440e1aadb2f542bd21166825ea568"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "182053.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/182053.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/182053.png",
+      "reference": "datasets/references/B100/182053.png",
+      "hashes": {
+        "lr": "75a38c213664ff918eead1fc446f3f1c31c8a06aa8d5a09392428c63fa64c88a",
+        "gt": "200eb08895f995c1a09e348b48ad30172911af81fd949299f95b7b6b45879eb1",
+        "reference": "7a4fcfe12481649a0ace2b99d592ad121bf2bfe588e0ca43270b832df95023fc"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "189080.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/189080.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/189080.png",
+      "reference": "datasets/references/B100/189080.png",
+      "hashes": {
+        "lr": "2143eefdf92be9e97c34c5bfc0d956fc00609a8f5e03961b93151558673e8598",
+        "gt": "6c7917585e4782945198ee809d2e16976729ed03f9428b4439fac16fe3642d70",
+        "reference": "ac66166375aa9083cec4640625306dafafe6a6111cf85ec4cb26dfecd4a2ecef"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "19021.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/19021.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/19021.png",
+      "reference": "datasets/references/B100/19021.png",
+      "hashes": {
+        "lr": "1affe0dbb22ab15745493c3d6716f31c6e6ec50f515a917217e247a729a26096",
+        "gt": "95cffe9758bfa78543528212bdb5f04639ae06a66b20308760281be30ea8bc76",
+        "reference": "2ac0c18dd4e390423d8f682236bb065b1b4d6320f1e2f069452265c840e56537"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "196073.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/196073.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/196073.png",
+      "reference": "datasets/references/B100/196073.png",
+      "hashes": {
+        "lr": "7ad11d4024c71185448cf3603e2a975f74d40715849f48d6aa7e79a38ea22767",
+        "gt": "c36c0f782e6dc5a89e843ede49472208a23ccc7db723fe4dec073a9ba1fd6d49",
+        "reference": "99bc1b647de5c77629592bdac5614fb52d9dde6b0e835ec6d6546583491b719e"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "197017.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/197017.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/197017.png",
+      "reference": "datasets/references/B100/197017.png",
+      "hashes": {
+        "lr": "ef93438c69b1a13000430c3489d654af1351c9b4f52c15e96af625d20803ac73",
+        "gt": "f80d1d2e31b7f68a884aa09d28cb877c8428c90c456c93e8535c39c8aa63ea8d",
+        "reference": "3771404a7f4c8e1d0ab0c71845b8fb90ba9f60dbdf93308b6d1a39a67ab6909a"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "208001.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/208001.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/208001.png",
+      "reference": "datasets/references/B100/208001.png",
+      "hashes": {
+        "lr": "25d20823b502931f437c82c5b95f3d004bb48458c9055c9acbc2cec192c8fde7",
+        "gt": "598644c16ee232fa1d01b6e0b08ac476763da775cead3819fbd9d0bec59e00b8",
+        "reference": "56f5356158c06f92d7cd8c85b1f3b0cdd2340300ed044f46ada5fabaa3543b19"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "210088.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/210088.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/210088.png",
+      "reference": "datasets/references/B100/210088.png",
+      "hashes": {
+        "lr": "0459310cca71a7d6ecff6066124140daf1f4cc6a76df7d52ec2e4a0bd1916f40",
+        "gt": "70e373cf7a109d3c16bb3e3697d42e70ffd855900cc9752a3f7b7177052c6f88",
+        "reference": "a772b095b507a6d15a616da9707a993f2cade46a96e2c9735900c268bbbbe871"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "21077.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/21077.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/21077.png",
+      "reference": "datasets/references/B100/21077.png",
+      "hashes": {
+        "lr": "40eb8ac4dfa46ba9b51b85423ecb6bc45524c0b5282f076d1d0f554d9f693d98",
+        "gt": "efbcb87a41f51420478c9facf17cab60a4b2689bab275bca5a8d049a8b592858",
+        "reference": "6ac2ec5a6e6a81423d73dd3e5290b8930a41bf8f866291a9f65340bc626e548e"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "216081.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/216081.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/216081.png",
+      "reference": "datasets/references/B100/216081.png",
+      "hashes": {
+        "lr": "729d300681d643c209a2a3a85429672f2e118e3e5ebc76d852bca98ca49e269a",
+        "gt": "16991acedc510b3d6ca0d19b174f325d6a6af31409a1aeaf1936874a65407838",
+        "reference": "75dcbc841ee118055355c1eab17a65bfcca0e1606d6a4e6fc08d330fe3dd8a75"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "219090.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/219090.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/219090.png",
+      "reference": "datasets/references/B100/219090.png",
+      "hashes": {
+        "lr": "dceca30e452b21fa6f7e28e9ad031bd4824283e720cb36dd21ca3936753b6172",
+        "gt": "445a1dde8dd878b55d94934a4eb0532578ce2c1515b917d8ad322e2e22a5d171",
+        "reference": "557e049b6cfca86a61e54d94b94d896003e8bfacfb5a910e4db82f73ed2c5ad1"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "220075.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/220075.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/220075.png",
+      "reference": "datasets/references/B100/220075.png",
+      "hashes": {
+        "lr": "9dcbe26e6a7d891478ebbf286c99dffc1ed5ab6d5104f9a1a978bdd284f1f3b3",
+        "gt": "cabfedafc32104c6d8af85bb671895cab1d1a0bce7f8ac392d7b5f68b9c3c380",
+        "reference": "fb336b850a8ef67ae34fef33890bfd2ba0492e6b79b23e34178e25bd16ca714b"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "223061.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/223061.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/223061.png",
+      "reference": "datasets/references/B100/223061.png",
+      "hashes": {
+        "lr": "7beb2443823f2faff36b634e79ec1940aec491504e5d375ae4dd92672ab5055a",
+        "gt": "cc0e4f81c652b003366123a91a6519af06361c2bedf73dd253c4f4742f9e9319",
+        "reference": "5a8a4119e915a4704496f7777aafe2fe869c66d97856d37fe209145df42610cc"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "227092.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/227092.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/227092.png",
+      "reference": "datasets/references/B100/227092.png",
+      "hashes": {
+        "lr": "c0ae54aaa09b5c1752b5b8e9dae9ad133e663b288dc4ed8a7bd80f633684542e",
+        "gt": "fe57fd0ae1e0ffb0cec65b8a7362b9b6d701b35aec4564b54a6a5495611e1ae9",
+        "reference": "61281256a9e659120a088f99209151bb21b61eb9b6e755e00be5674507022e69"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "229036.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/229036.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/229036.png",
+      "reference": "datasets/references/B100/229036.png",
+      "hashes": {
+        "lr": "a50e53cc90c68935109b4ee68289671cfc0ea60cb3a0ac0ed30614ca3b95aecf",
+        "gt": "f2633964ab62fe9de8ea221b621e565f3d4cd28db8d6ca681aad94505aade4c9",
+        "reference": "cba37ea1cf6590270df46996261ef7801041e9ab90d153a3175e70cffeadcd8b"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "236037.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/236037.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/236037.png",
+      "reference": "datasets/references/B100/236037.png",
+      "hashes": {
+        "lr": "2091352cbeb58785e89927a6c2564dbff3940c22126b8418d0315889f55a1c08",
+        "gt": "1105e99cfac3c6be2bd32cd16739fca8211e2161ccb22ee7e2e4c480558013d9",
+        "reference": "73c4a76bc38a1b58d14fbdb7bfb240f66836eb9bd439bb76045e59da572b7fe7"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "24077.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/24077.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/24077.png",
+      "reference": "datasets/references/B100/24077.png",
+      "hashes": {
+        "lr": "d924ea7c22070e3f9c5606175f3b717a8d0b5b5ffc951b6f6a992dda7fde7490",
+        "gt": "6257ec894a5182ab357c457a641cfe5da81357a0a965a58ebc3229a033f35d21",
+        "reference": "bbe94a79a1b861da7603599b01291a69a00b9b2ab71798b412099062e012348a"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "241004.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/241004.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/241004.png",
+      "reference": "datasets/references/B100/241004.png",
+      "hashes": {
+        "lr": "af9e6073e2523abd7010ae67ea7dc26b11b83490593b11d5d0b14136b6a18cf8",
+        "gt": "7631813159b6d8ae58c8969ec80bd6b3f44fe2aec05e09219e40358feff7ebbb",
+        "reference": "7228d4c2cc8569ac1e14d03a45ce33522e58ffbdccd2ca799c7532b1bb7b395e"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "241048.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/241048.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/241048.png",
+      "reference": "datasets/references/B100/241048.png",
+      "hashes": {
+        "lr": "f895d52fe0e9305c80122694d8a9d1619e1766d1c5849fe47488cb9f81fe558e",
+        "gt": "643db51057f94acec79ee7db1138a04fa6fd6a211d003fd9ec99df330bab8057",
+        "reference": "7b1ee46a9fedd07bf2c357569930b322d8ce19147a879942e4fe3fcc38efc2b3"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "253027.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/253027.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/253027.png",
+      "reference": "datasets/references/B100/253027.png",
+      "hashes": {
+        "lr": "43391ef14324f67516f12ea03a890f33d14341f64d46de39fa56cc6da336eda5",
+        "gt": "d25fddbe78c858c6a15500280b732649b45273963c20a4bf1ed31a75d5481d33",
+        "reference": "6c2c3824b4a389f9f157066a53b0f3dc5ae001c911fa8fa387faf01c0e2a1e82"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "253055.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/253055.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/253055.png",
+      "reference": "datasets/references/B100/253055.png",
+      "hashes": {
+        "lr": "451df096d4afb5adefb411ab0bce3657a8578f282900e9a7378e17a785f054ee",
+        "gt": "f76fd900ecbe9786ea5e25b57597c362f092d7fe1c086275477cf99851f43ff5",
+        "reference": "7faab30983123626e6ecb45046fe8c609bcab73bb5c90d9364f8994e4eee32de"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "260058.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/260058.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/260058.png",
+      "reference": "datasets/references/B100/260058.png",
+      "hashes": {
+        "lr": "5f66b61f292226f255c3fb2d573aba0ed0c21cac47837e97888ac8db74738232",
+        "gt": "ef2872174062856c4605b11de4004e7dcffcf9b2fc65c3da11d11ddf3f331769",
+        "reference": "bef0adc80fae08872bcb3fce02b62e8d82ec0a12a3f7fe139a6bb3f1b7085a33"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "271035.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/271035.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/271035.png",
+      "reference": "datasets/references/B100/271035.png",
+      "hashes": {
+        "lr": "c76da7ae7491271d78ad30df678280cd5c6e5ab9c8ac876c47b99e9c858895ae",
+        "gt": "b1d634f865c1032fe6d1c59cf04277b90b1d8ed9cc968740528db5357d4c0219",
+        "reference": "9244d147063bc203391b7907fdb425351b9a776ba2ec0bc611ffb02a97c325b8"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "285079.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/285079.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/285079.png",
+      "reference": "datasets/references/B100/285079.png",
+      "hashes": {
+        "lr": "d1ef77ec1103fd3abf253e5939b4b0637bebbfa6bb403083a3817501eae1eea8",
+        "gt": "ddaed2e6a2931b7b5170a2d6fba240163774b950a8cb33a22033a7f6e7a00f18",
+        "reference": "d8ac15fc2f0ca562cf5d53acd9eafff8e241a0a01ae400394910f68632a898bc"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "291000.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/291000.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/291000.png",
+      "reference": "datasets/references/B100/291000.png",
+      "hashes": {
+        "lr": "76933e736f1b34864f27261bed6d50a7f3092aeab36c335bd3bb55ba5238d22e",
+        "gt": "f78447a169d1cbbd962a0e38117a1d1604fdb608b7e29468f7c6af8a452039dd",
+        "reference": "748b7f69655cdb538b952f8936be2dfca29c47a749159b52e88f95f637709f71"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "295087.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/295087.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/295087.png",
+      "reference": "datasets/references/B100/295087.png",
+      "hashes": {
+        "lr": "ddd1e7bafd3b4edfb447d31a7e1cb3bdcd7a7ff3fb439d7a5325d01cb085e016",
+        "gt": "48c93a8c547fbe8c0ff90328209569dd4a76a965286173058f8a684b6cd456dc",
+        "reference": "4ce5614b0f8bd8097b15c5821b900f57639abf95f06a4884669981cda5dcf3d2"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "296007.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/296007.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/296007.png",
+      "reference": "datasets/references/B100/296007.png",
+      "hashes": {
+        "lr": "99777f8fa650cceb90af5377735ddf3ac582eaf9aa3f7dd7a004189dcf9a3832",
+        "gt": "c950c1554beeb4d5194031d4d30540da272fc86948265c398628f956cd8b0425",
+        "reference": "3e760d0a3c8f1830671edd27b03e5dd85f3e6805856c5a35b815625b8bed63d8"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "296059.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/296059.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/296059.png",
+      "reference": "datasets/references/B100/296059.png",
+      "hashes": {
+        "lr": "3d0a2d239edb167c47017a4fdc0e633d106f7bc722ebcff29b4b8a670065000c",
+        "gt": "4675477b863d16cdc9dcdc979fc4855c7e2f15d63ea2b834d02ab1a65fe752e9",
+        "reference": "96bdb07196f9ed8ff581d839204d959c7af8ee80e3dec9cbe186908887f6c11d"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "299086.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/299086.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/299086.png",
+      "reference": "datasets/references/B100/299086.png",
+      "hashes": {
+        "lr": "6fe3f2c84804542ac0b558b2b811128ec32e4cb3a4d823e88e5f0d9703ff015d",
+        "gt": "af644b58ee9f9faa73f09c1e5addadffe61bac1df8739b08de17b2cf4c4033ed",
+        "reference": "cd5727bc89d4d58c5654f30865620c9dadc28d793ac6b7a4ba903ef562ded900"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "300091.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/300091.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/300091.png",
+      "reference": "datasets/references/B100/300091.png",
+      "hashes": {
+        "lr": "ab053c214e01dcc61c828fa0fa1a332efdeb3c7e90371db2b9fc1fceb06900b7",
+        "gt": "4ed7ec9dcbc556f210b9750edf20edb2e0ddea23e261664fed2a7874aa344fbb",
+        "reference": "d7b570819d9be584f37da3f7584939a59ed2c24f5df6a10a49ba2f17a113900b"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "302008.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/302008.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/302008.png",
+      "reference": "datasets/references/B100/302008.png",
+      "hashes": {
+        "lr": "94860059cda1d234e8f8c058341056e8a71e37349eab1b33a1df342866029e54",
+        "gt": "deb9b72627de61d2fa54ac6233a7344af7c6d39a8e34a31a649f87f6116f13e6",
+        "reference": "18211500b495995736ce4b9483bfc1df29ebbb2ab97b9723efce02da44d11cbf"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "304034.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/304034.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/304034.png",
+      "reference": "datasets/references/B100/304034.png",
+      "hashes": {
+        "lr": "1366ae3fe16650c1a562fae035416332d5704d43244ac2942f3caf04df331b91",
+        "gt": "66a783ba5ead710c26e11872825353d375d13c2f62b7ee2904fae23d7ccf3abb",
+        "reference": "4fdf950397fc0cccc81026fe30f3dd3608cab482b11e6f19e2d26466941b560f"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "304074.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/304074.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/304074.png",
+      "reference": "datasets/references/B100/304074.png",
+      "hashes": {
+        "lr": "a1a2886547d59ab293b6e24e3ed623d80f6a841d88be2a31cc23b62edd9c5d4e",
+        "gt": "cc507ab302f5552e3916d8224312f00042e0b20577bf5206dca30d74b60e859e",
+        "reference": "3c6a32981bc15c0a5581bf528faa66f6f73d82ff9da323a4cb2425d917e5118e"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "306005.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/306005.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/306005.png",
+      "reference": "datasets/references/B100/306005.png",
+      "hashes": {
+        "lr": "c5129b4c26f4455d3bfc379df87739baf034b39068fc445c2424d7f012c164c5",
+        "gt": "079fedbc47f447c024d7e0085e6f416d0352e03f7c0d21cca11399c29e58cb6c",
+        "reference": "9be9aa4a500f60ea341678bcf3f0dc9c9cd78b04e939d012c55fa06e4dbbedd9"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "3096.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/3096.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/3096.png",
+      "reference": "datasets/references/B100/3096.png",
+      "hashes": {
+        "lr": "29edf6a3fc9bb08259dcf0dcf22367d7de31098a77005b46fd50661b1d296a3d",
+        "gt": "8fd9f62bad0f64a35563689bad9cc9ded51c4d9b6332952fe9f0d57303c6bdd5",
+        "reference": "92c78c44b3b137d3c66f4a6595164cb1a51c9b464ebbca2e22c63c42983258b4"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "33039.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/33039.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/33039.png",
+      "reference": "datasets/references/B100/33039.png",
+      "hashes": {
+        "lr": "0c374a34768be509ad28d4a8f6fdf50814d88d60d4a728ef8df9f0e37cb8f3a5",
+        "gt": "4653856c732ccb9861981ce7490dcc93dc216d91b29a5feb62744491defd17da",
+        "reference": "cb7648255115910fed45df3dcdd9b64ae6d960efddb668d7ed8bacf06095a5d9"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "351093.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/351093.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/351093.png",
+      "reference": "datasets/references/B100/351093.png",
+      "hashes": {
+        "lr": "09481f73b9f511839fff783f5a0479d647d201c69fc3bcfd44b393240ead1b91",
+        "gt": "818a694971fee142a3b60407542eeea5945c0a16d5bb70ee6ec76d37b18598e6",
+        "reference": "3886bf44ae14044bf69850fcdb720e76219da2a0b823b811f9ef43dedd2f2df4"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "361010.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/361010.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/361010.png",
+      "reference": "datasets/references/B100/361010.png",
+      "hashes": {
+        "lr": "7102d7aa81dd58fa11c4a15d6f8b227bf6aae604823425f60d4f9205381ba9fb",
+        "gt": "f0c6cc3d21c3b607ead1ac0697e0768dcfae3f59eea98e0de67070f630455e09",
+        "reference": "46a8f15855635ad8f8e11f28da85a14dae564d031a17b24e73f7e79d467d2872"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "37073.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/37073.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/37073.png",
+      "reference": "datasets/references/B100/37073.png",
+      "hashes": {
+        "lr": "ae160981291c3eece7f7e3c2971d560c5237a8fe03049be314169158ee04c2ff",
+        "gt": "3efd81b919f3c68aa71f2fc6276034f57730f94115fb95f96cb6f8ffd988f19d",
+        "reference": "606ea4f7e8222b4069c6caebe837a7e264cb92e7415b3bd9cbfd1e35f377f3df"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "376043.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/376043.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/376043.png",
+      "reference": "datasets/references/B100/376043.png",
+      "hashes": {
+        "lr": "d0346283c34329cf137066dda3868843ab23aa4ba9e30ccdb048ae8b0013a177",
+        "gt": "3acaab395c9b4a4e9f0df36f418fbaa2b3a106a015129add23b4a970cb3b3817",
+        "reference": "c8e9d371279b352251d5b281dd28b9fc9a2ce8e014f1db2be7a783e4c6b24063"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "38082.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/38082.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/38082.png",
+      "reference": "datasets/references/B100/38082.png",
+      "hashes": {
+        "lr": "7fbc16dc008ced85a65a1b709de33a29fa1bcbb11365d3d4305cde798f11ff46",
+        "gt": "55570452740d1983d2c1e5a4a08175646fe7b9168c290c54072191587361915d",
+        "reference": "7702c31b22365d7739fc5b02e8707a818034904bf3ff6a8354c53ec536a661a1"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "38092.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/38092.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/38092.png",
+      "reference": "datasets/references/B100/38092.png",
+      "hashes": {
+        "lr": "03f55fc50f36b47f6ef76baada9a91b4c7d323b488147bddd8059c65e5a7002c",
+        "gt": "065d7ee0dca7f86aa3cf9ceaa693ebda03d268a610edee7fabdec38ff8f71092",
+        "reference": "30ff8b3072a09405c15e042e3d8262cf864a4b3c2486432706b09e4368b39ba0"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "385039.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/385039.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/385039.png",
+      "reference": "datasets/references/B100/385039.png",
+      "hashes": {
+        "lr": "0781cdd1ad84c9d2f628ed229772082ceccb49c4d0773c08ca9e4042a208d8c0",
+        "gt": "38a13606ae7415f0d303ce6cef451aed34af05fae25673baf50df563ebc4e173",
+        "reference": "8f09f316b0b38d60f7947a1829936f560e6c2b5f2064fd5e5f08c448a29f24ff"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "41033.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/41033.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/41033.png",
+      "reference": "datasets/references/B100/41033.png",
+      "hashes": {
+        "lr": "d6fae7eaa779944f8919228d5f2837023cf1b0bd2c547787b97ccc27f97fcd3c",
+        "gt": "99d7025bf78b4bd23a4168b277d06faa4668af0c6fbd89e63b2f171a691df41c",
+        "reference": "cbb6987cab0467d680f8346a5c4312e037c85dd700e084c7cd94fa24f07cb60c"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "41069.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/41069.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/41069.png",
+      "reference": "datasets/references/B100/41069.png",
+      "hashes": {
+        "lr": "d7791c1972ea2200e9cc5f080507ae98d948ec6be28f5872a08bdeb29ccb10a1",
+        "gt": "8ff05bc46473b4fe03a019c7080b96eecc8bd9143e96b273d21f0010eaeee511",
+        "reference": "510bdd23a326dc93ed0f6ded4bd978b63f5d7a4bdb0c90f5f014dc1dda6f6cc2"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "42012.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/42012.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/42012.png",
+      "reference": "datasets/references/B100/42012.png",
+      "hashes": {
+        "lr": "f29f814d0a1ba043a795d29c4ead266eb9242a74553fe3d354085b9beec678fc",
+        "gt": "630f9db8ef0505fe714bd220cbe396ec1e365863eff26f43fb7446ac99545f35",
+        "reference": "8e37754644abc718bc8068b2df41bd5012a1e1adbb3c56aeabbfd5061b37f1cd"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "42049.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/42049.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/42049.png",
+      "reference": "datasets/references/B100/42049.png",
+      "hashes": {
+        "lr": "5cdd3754905242452090bc7c29dc327416571fe1573c1811bffe6e7825f9f028",
+        "gt": "9395e4139e821c7d9506bfcd62c557562dca2ad35f681e6ae107c31d5ed761d8",
+        "reference": "bc2ec74acf82fcd407781ee214c126d2e13f1b0294185de83ae210e4cdd49f9d"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "43074.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/43074.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/43074.png",
+      "reference": "datasets/references/B100/43074.png",
+      "hashes": {
+        "lr": "5ec8801459dd0dfcf331028284fe148c76ad395b4ed4880185be930ab8f030b4",
+        "gt": "8a36214818a185aa27bfd5c9b12588bcf39ddd3b43a0e8452fea037ade8dc7d5",
+        "reference": "b000e02c0c41aabf3e634bb181dd1ffe48117812623bc7f781103c23c8bc098f"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "45096.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/45096.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/45096.png",
+      "reference": "datasets/references/B100/45096.png",
+      "hashes": {
+        "lr": "4cd136d05b61add110dfe5c2b30a1b37f8d708cdeb724e6110f5c35ee1c0df50",
+        "gt": "be24ef5408f34b71c7f5397e1fded0f32d3b9fb3d16d6b5980e4f180f9c4b099",
+        "reference": "25972acc87fee07c7a8f1f69d91a567d8958cece5a1831144c05a741ccf2b46e"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "54082.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/54082.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/54082.png",
+      "reference": "datasets/references/B100/54082.png",
+      "hashes": {
+        "lr": "1969c86fa51b38400fa74cb0d04eea885e907079d47f15f9ad8b0e9fb954d4ef",
+        "gt": "f035b4b24627a3f480427f52a53117e5c7ba3246957ac8b608afdb60c8ed51dc",
+        "reference": "f28514a70ad381816bf02b808b12eeab89972fc5111683331a8bf58b9ad4873f"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "55073.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/55073.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/55073.png",
+      "reference": "datasets/references/B100/55073.png",
+      "hashes": {
+        "lr": "011038cdffd793885b0293da50f98c5295627de5bc5177a09a98383924df685f",
+        "gt": "bd6fa75c45554cabaa9d85260d8cabb43eaaa599c1041802aa33e0889b755441",
+        "reference": "555aac577000e0ae8be6187ad365907d9174c32800cac9f12c3840b06a1b5507"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "58060.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/58060.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/58060.png",
+      "reference": "datasets/references/B100/58060.png",
+      "hashes": {
+        "lr": "dac75ac5634c30a1338d4bb0c90e56e5125d8ee7bb887db9129fd8bfb7d8cbb8",
+        "gt": "d365d5ab4e33cac83312b219093aac4f71873a7ace91ef203d6771ee2c2bc176",
+        "reference": "d889a2dff552f2e93871255fddaedeec8127861ccb14ecd57e8095538c24bdd9"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "62096.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/62096.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/62096.png",
+      "reference": "datasets/references/B100/62096.png",
+      "hashes": {
+        "lr": "13e798101fb56b1af27f9d5f2dc0252b5da9ac14f5d4cc67020a18c2be78f094",
+        "gt": "b75d691a5d1c8c92aec1547566bb27aebf5271f2551c84acf449ecb480de8b4f",
+        "reference": "b2fcd751a6dda2f8ae9415f7930245ce6d78df87c0925e822126c0772d84a2f7"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "65033.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/65033.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/65033.png",
+      "reference": "datasets/references/B100/65033.png",
+      "hashes": {
+        "lr": "7353de8db3653f9929f73d7f584a1e48e353893c413d61514b5a10e738982b15",
+        "gt": "d544548972addcaf9b18f3b4cec02fdd2b0f7183ed352b483981e7e1771b6e14",
+        "reference": "78f40b6cbd97d665f6b01c2a1f88791a9f63837723cac67a020a6a6e1737ab14"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "66053.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/66053.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/66053.png",
+      "reference": "datasets/references/B100/66053.png",
+      "hashes": {
+        "lr": "6f3316327947b5f6d738aa87f84d12809cc8030c3ed0b9f9c27777f1b4406cb3",
+        "gt": "ebfb69c64874450da58afa5cd3baf4927c8280ffbd36dc36ed8bc1b7eff168d2",
+        "reference": "a186154aef27d1ba389245159eb8ad66ea87c65fe63db9cb5600689fd83b62b2"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "69015.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/69015.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/69015.png",
+      "reference": "datasets/references/B100/69015.png",
+      "hashes": {
+        "lr": "26d15440ca6f9107e29da5659abd4b16a95cc2309596f18d4646170bad922b8f",
+        "gt": "f1efe9c87a9b26ab506957d421a3e5e0c0422681b8cff4d48395008d21032ac0",
+        "reference": "7a69b13d78611ad22b199156831de32f19fc781cf8a11e8cb61f68352f0bba32"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "69020.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/69020.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/69020.png",
+      "reference": "datasets/references/B100/69020.png",
+      "hashes": {
+        "lr": "48ee54ec55432c0998e57e7cf3853987d3082889f025ac186b5cfaaa7dd384a2",
+        "gt": "e8b7028e88d3427e44fcc7b8366f9ebbd7b5c4cbd580617103dff0c75971940a",
+        "reference": "a4308e9035fa42b2927ed47173f2c80d43388dad6094ce782ecbf3a00611c8b9"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "69040.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/69040.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/69040.png",
+      "reference": "datasets/references/B100/69040.png",
+      "hashes": {
+        "lr": "f4176e6e8731ff958c96b3d897349642f38c61b73f2b2c1849127a7e7c789732",
+        "gt": "cb76997c254c4f5d02a1e6f812308e19bc9384bc5af5a0fdbbacce65e52d629c",
+        "reference": "dd6c56e9e1b0be4155351f81b78a7e536cc49f7556df66abced4d707d9f8a9ec"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "76053.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/76053.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/76053.png",
+      "reference": "datasets/references/B100/76053.png",
+      "hashes": {
+        "lr": "0d258689c65c33fb99d2a6829f73dd42bdf1e7e85588895d349745b2251dc6f9",
+        "gt": "5f3f2ee732e25dc0c6156c7c011029e0f946f77a9df247247318fe1b454c147e",
+        "reference": "d4951efb2ff68d960efab9922d7cca0fc57db408dbe94ad03b4cc61bc9a5d7ef"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "78004.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/78004.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/78004.png",
+      "reference": "datasets/references/B100/78004.png",
+      "hashes": {
+        "lr": "ce6958216d5a616d43c476fa631e0a2fff8dd0a39bf5bd74afd5343edb1528bd",
+        "gt": "3e73700ab7d7f3d6393e43c9065b33c2602a95608be6659c3f263e9e94d73a22",
+        "reference": "0003899db4bd3585e41f35fb49cbe6afdc2162d7ee058f09b616b74a3691c650"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "8023.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/8023.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/8023.png",
+      "reference": "datasets/references/B100/8023.png",
+      "hashes": {
+        "lr": "3e3c1810f59b2bbedfcf4f5c7664725d7a42535c89f7c6d3e1d92e9a5cb6b563",
+        "gt": "4accd5794682321b500a8aa87bfd2614190dad8e5aa4ad81d8867cb9f539b728",
+        "reference": "3742157c5f4b432ce7afe59e0207a6427a1e992d4ef7c31da042c5660c2ee7d8"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "85048.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/85048.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/85048.png",
+      "reference": "datasets/references/B100/85048.png",
+      "hashes": {
+        "lr": "dff7a032ccd6486f6d2724a2472162404150b6e1c786561b79864a325462f3ee",
+        "gt": "d8f5f2a796f0840b005a954ce9cfe3793c43f25def2bd7bbe7096dff8d77efee",
+        "reference": "e73b48c8c717f3a3a43733f04346e1efdef6fabec949c79f51fb02c1f37080a7"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "86000.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/86000.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/86000.png",
+      "reference": "datasets/references/B100/86000.png",
+      "hashes": {
+        "lr": "5bd030d260560de56e4fb3dcb922c1b90455745c6e4043f583b9f7bcf65379ad",
+        "gt": "dce5d55ff8ceca05cefc7f87aa7777c1ca574a06bcad1ee0f1e1b06649e7f7d0",
+        "reference": "b8c77a6566d1b47b307468c050d328e56a6f49233941f0a8e9ed93084ac46685"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "86016.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/86016.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/86016.png",
+      "reference": "datasets/references/B100/86016.png",
+      "hashes": {
+        "lr": "5ef0b022a33916800fff43a652a626eff32d8cbb69e550c11837e9508f66fe7e",
+        "gt": "d7e6fc0057066877b26741a2e5722cc19e4bd0b8c9670c11fa40c59c4a83ace1",
+        "reference": "25ee35da54d6137423e881b2bdbe90f4faee18d03b3b27970b55b89c07da7a8c"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "86068.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/86068.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/86068.png",
+      "reference": "datasets/references/B100/86068.png",
+      "hashes": {
+        "lr": "360c72cadccf7b92b9b6461e458f3e19fceee806aaa87e8ea4777355e0a0d6e4",
+        "gt": "cb1b7cef96f5aa95811465d51dc74d1c05a97270e0b7646826a9d53f68f6faa1",
+        "reference": "199480a4e9218f5bb49bacb137dbf73d07197cfdfff40fbb8ad86580129c23d5"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "87046.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/87046.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/87046.png",
+      "reference": "datasets/references/B100/87046.png",
+      "hashes": {
+        "lr": "af213ec0188665cdefe4a899ba7191d137f0dab7846c0ea7388e06f83baac9a3",
+        "gt": "589041b0527584d98c7b646b72d5551d5685f2c5afc954fa6f2bbdb376b0e365",
+        "reference": "f8e90277f9b390427367ec6caa279001a6d3e36bea66ace54f89cb6c46e8e4aa"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "89072.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/89072.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/89072.png",
+      "reference": "datasets/references/B100/89072.png",
+      "hashes": {
+        "lr": "0ff1d09e003b807dbfc411560f2300a9c115fadcadc268084044388bbae0bbb8",
+        "gt": "b2ccf470beaa7b8a0f559468d56747a109a9c803f432a06c3a0a4766e08af6b2",
+        "reference": "bc5164358516201ef34209eb83c3d8d07f8bbb2ba52265cd8aec6694926092d9"
+      }
+    },
+    {
+      "dataset": "B100",
+      "name": "97033.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/B100/x4/97033.png",
+      "gt": "datasets/TestDataSR/HR/B100/x4/97033.png",
+      "reference": "datasets/references/B100/97033.png",
+      "hashes": {
+        "lr": "818c04073c21bc5ddfd811362f795a482b6536d6232c643251e1a1aabcef04b6",
+        "gt": "ab08af0849c10e149ff08d28eb7a78236d51e65e0fe924ee1b8e212778404aa4",
+        "reference": "deb8c1eb2bb66f3d7612f2c9230e6621404cc2db85684793154c0e0d3c23cfa5"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_001.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_001.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_001.png",
+      "reference": "datasets/references/Urban100/img_001.png",
+      "hashes": {
+        "lr": "fc99492f28616b5b4914b05ac43b61a22de83f70c2ad26f3d4bde0d1eadbbc2f",
+        "gt": "7505cf2e689d5b53bfb0ee50229c4f6698b03fafe6b0df952dffb418d49d9634",
+        "reference": "d278288cbba59aca66fd1ccde685e764ef37d38af3166657efb36a3258ab4ce8"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_002.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_002.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_002.png",
+      "reference": "datasets/references/Urban100/img_002.png",
+      "hashes": {
+        "lr": "3973f19af25dda1ea186200c2fc37c73c0bfc36e537e96fe5ad71acae4cea047",
+        "gt": "7ff144b68dc9d9177a4b91906b25a0c44817e63360f6d88782f84e792b03d881",
+        "reference": "bfacd55050eab53802045ff525ffce16a60e8c7917dd6890528271107097a01a"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_003.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_003.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_003.png",
+      "reference": "datasets/references/Urban100/img_003.png",
+      "hashes": {
+        "lr": "a7fa753a81401bbedfe0ac77111832d2b2b6cda3df258ee49748824e8d4cb73a",
+        "gt": "0c570832754b347f59305110d8b4c5df2315962fec05ab0c2fc742d278feef81",
+        "reference": "c7e77fca781928aa2f1ea9557671d55ed5d17625cd4a7a6eb40c178b6f524021"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_004.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_004.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_004.png",
+      "reference": "datasets/references/Urban100/img_004.png",
+      "hashes": {
+        "lr": "4dc12d3477458325e9f1ef71a9ccb8156e2a827fe414d298f016ec9145290824",
+        "gt": "9490e3baab9a6b406c24d167ab3000f6104e3a93fd05cdfec4dd585eccfd1f7b",
+        "reference": "db9907aa84962d5b864082ec7aaf32319ed7b3ba303582b94612beb441f73b17"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_005.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_005.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_005.png",
+      "reference": "datasets/references/Urban100/img_005.png",
+      "hashes": {
+        "lr": "d543e6f40f72ad48bf1a24e0e20e1596c0c8be6af389df66ec858e0c53f5ecec",
+        "gt": "682419775634cc7a3a46ddb89b643660f0c55ea0569bcd26de93e854ab1c75cd",
+        "reference": "a561d452365dc4bc6a45add3ae0494a60f2cdf4f27e9591b2fa3bb0654fe7aa4"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_006.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_006.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_006.png",
+      "reference": "datasets/references/Urban100/img_006.png",
+      "hashes": {
+        "lr": "da914f90899ee1ddf559d02283b529bf157efea10a0085cf54f04f59a1616acd",
+        "gt": "90cefb417513deb4e30ecc1a15ee8c7379caf52b2003e5e0eb963ac15f522ba0",
+        "reference": "160709f3513dd2ba90329fdf6cc6b69018576618ee51240308344c94f05f4139"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_007.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_007.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_007.png",
+      "reference": "datasets/references/Urban100/img_007.png",
+      "hashes": {
+        "lr": "1abf9d55f24635259e80f07768aca2a3a179f54c0bed07be293d4131023916c8",
+        "gt": "d845d48147f4b42950948c5f8a32c426ed537e3861947be180b07f4a03172e83",
+        "reference": "387ec3cfbb4affa54f2de708c987542ab5bb612b249bef66c3f94a70043af2b4"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_008.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_008.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_008.png",
+      "reference": "datasets/references/Urban100/img_008.png",
+      "hashes": {
+        "lr": "1a418dc4ea1943d630236533d355a1aea28487698062dbeef5cf8c52278cf66c",
+        "gt": "b62264cdeffa4d1035f13ba1fbf6635c103eef8541a617073402c65596601774",
+        "reference": "d7aba25273a3fd36f1f8909e401d6e5441f4a72be670573a71c9c821fdd1a2d9"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_009.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_009.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_009.png",
+      "reference": "datasets/references/Urban100/img_009.png",
+      "hashes": {
+        "lr": "29f4fc2a62b76c570a0ddb2bb5007a7195a021a9f49b5665db95b5c2da5148bb",
+        "gt": "ad7a722a2d787299bd05b91c1b5f2dc51babc056a25e40876524b63b6d4fb1af",
+        "reference": "b29879755049dfa8e91001db182bd1c20b8652f6ce22653b902131560476257a"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_010.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_010.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_010.png",
+      "reference": "datasets/references/Urban100/img_010.png",
+      "hashes": {
+        "lr": "9a56a020e9486cda7a0892ef80ae21a7b1b1d6ad6cf79908338f59cddebf896c",
+        "gt": "ba89ea521d19fd38fb7585598fe2ef59f7794337bae0164f9ac6925b22ca73f4",
+        "reference": "e6eea472677a504600a6c19d72b43453c2f386a4e785a4fd54c7b4028db870d1"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_011.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_011.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_011.png",
+      "reference": "datasets/references/Urban100/img_011.png",
+      "hashes": {
+        "lr": "da81d093b53f6258544d7fbafabbd99f460cc6dda460427f5853f9512dea21fd",
+        "gt": "808135b39d4dd1f9a8b5a5026f52284d8365039d8f3661eff1619d0604687ea3",
+        "reference": "2281e75be540943c2399f5e9ce4aa5f540ff6783752a5887e4b460187346c62c"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_012.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_012.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_012.png",
+      "reference": "datasets/references/Urban100/img_012.png",
+      "hashes": {
+        "lr": "a914f520e846e7cf39e344497badd4925da9376920d20b816c7789baddd4b050",
+        "gt": "e16cba482064e751a389aa2725e77758e9a424bacea413f7e7b833fd5d186ec4",
+        "reference": "02ad542ae2b0299f262b4fd6caba642d8d0058906cf533c131bdec6badc518b0"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_013.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_013.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_013.png",
+      "reference": "datasets/references/Urban100/img_013.png",
+      "hashes": {
+        "lr": "cf45891b728473876281161848fc91c1c43daf18f4ff48b5beca30831291e1a1",
+        "gt": "1ea6f4575aa8108903e9604f042e752f72a07eccd76f94f146737837305c3939",
+        "reference": "7ffc69c5fd9654d4df171fc18d50d170403d86211676559a951f6afd8ea2b040"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_014.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_014.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_014.png",
+      "reference": "datasets/references/Urban100/img_014.png",
+      "hashes": {
+        "lr": "7a604c2def5dd7f9637af71a27f37b18ae822f5c7c720cd7a53a5c6e6bb66817",
+        "gt": "bd5c93cefefab3301ea166f4e871a9b3cbc88513b1b5e01fe957db0fbfc8699f",
+        "reference": "733f79fd76b975e0c6aee6250ed1c70de2066f1ee924d3dfd9eeb503d701d0dc"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_015.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_015.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_015.png",
+      "reference": "datasets/references/Urban100/img_015.png",
+      "hashes": {
+        "lr": "c9580e34f25b6de92d6a66e4ebed060dcd7af80232fd58b3fd88d49f366a392b",
+        "gt": "ca9a0a6cb91cc695f5cd82a7cae28a8e9c6c45b98c273a0aa762610e1123dec8",
+        "reference": "eca99ed2974a705cab38ee51e86ee9ca22cff695d60fc0fc03e1cbe65494301d"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_016.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_016.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_016.png",
+      "reference": "datasets/references/Urban100/img_016.png",
+      "hashes": {
+        "lr": "5096b5f59dc91817fe6a37a12db77e8945c6aee59751afad9b508d8ee95a7607",
+        "gt": "73cae0512e13688753199683d9298c7884707c047ec39a2ff07440f3ee7cb7e1",
+        "reference": "57952f7b1db35cc5dbe153925bf5d44773ec766c5cffdc63038744292adea5a8"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_017.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_017.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_017.png",
+      "reference": "datasets/references/Urban100/img_017.png",
+      "hashes": {
+        "lr": "db21235fe6fac31908d362923a7d748045019496e445a7f0af5df0c844f2f295",
+        "gt": "3ae052668aa48b367de5675a2fc0225658f0d159f96f6657b672f043b61a2c68",
+        "reference": "8d20753fda22108796f3e314d504cff0fafcf780f477c1e4c68562b5100fa525"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_018.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_018.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_018.png",
+      "reference": "datasets/references/Urban100/img_018.png",
+      "hashes": {
+        "lr": "f79612c985b1c2394a7fb9caeacee58b1d7630d1912bb5d12aad923a8698fb1b",
+        "gt": "298e6b719205876059c4cd1e939857af8c6e9445eb3e0003098d62f40bead2e9",
+        "reference": "5822d2b4515af08bbe7694df55e494cdc9566f435d45b834d8a9b22e78f5dcb9"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_019.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_019.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_019.png",
+      "reference": "datasets/references/Urban100/img_019.png",
+      "hashes": {
+        "lr": "4163074a5001e246b756d575d84206dc15cb4c3df60473fd176a8b251c3018d8",
+        "gt": "60b41dd35854657e417c9577cf9741a6c5cc374a0153cf8a1c4334d70d6fe6a2",
+        "reference": "4b569a0c2facb5eb38def1d2d30d66b07b184bed59963c6765526219af0b2606"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_020.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_020.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_020.png",
+      "reference": "datasets/references/Urban100/img_020.png",
+      "hashes": {
+        "lr": "e312a6f8be425d5392a7ec11180133ebf6255ab9696ea6f9e0a7fea6a60d23e4",
+        "gt": "f78f356ca20b82206dbb1a189784d7ae968f7037f8911c4275c973850b8c4f77",
+        "reference": "aec8e55d289173aafeb7ff627714e9f0cc2978d3fd85601ebd9ce8fd3cf60ceb"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_021.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_021.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_021.png",
+      "reference": "datasets/references/Urban100/img_021.png",
+      "hashes": {
+        "lr": "47a6534c7356b024ee204e2aba3a0c5688a98011dd66bc49306b7e3778f6fbdf",
+        "gt": "1666f5f0606d184251f1cb57b87321de6a06c2def607f887238426f4364a0756",
+        "reference": "4951c381576b20fa039b6eb0b47ecd2d6d22f39022faea88bf46644466797221"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_022.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_022.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_022.png",
+      "reference": "datasets/references/Urban100/img_022.png",
+      "hashes": {
+        "lr": "ee8be42c24ca794776c9c0feab537f0f745ac062d9ca09cac10e74d6ebb3821a",
+        "gt": "db128d36e6acd82bcbc10259f7f06e8f9bd8a8bd65d98ecace27f451eca8815f",
+        "reference": "cc9c316dd13d7dbc4184e25e9dd61bb572c99b0a745742ee00e040ddaa068a46"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_023.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_023.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_023.png",
+      "reference": "datasets/references/Urban100/img_023.png",
+      "hashes": {
+        "lr": "8a3655274bbbe5e7f1043b3a6f942392f39c3a86ec792ff0c454d7065ca47d7f",
+        "gt": "d3b6ceaef23f72954b6f81eeb7585a6a6516f9b7cfd9292b2726da905786282b",
+        "reference": "ae4fa27bb4947d77957d0a56b0a8382ec131415b91d3ff3965380df480e84a52"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_024.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_024.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_024.png",
+      "reference": "datasets/references/Urban100/img_024.png",
+      "hashes": {
+        "lr": "eb35b0d1d0dad6a1a9481e0663ba2fed17a2f93485fd776a0046c04e8f28e532",
+        "gt": "90bd63810c30c3fda456f8760559a20666b6f42cd9117ad487a0f7d3e53105a2",
+        "reference": "93b3fff213f6491c70a1fa0bcc252baad84a0c2ac19db6253a800f372cf9340f"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_025.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_025.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_025.png",
+      "reference": "datasets/references/Urban100/img_025.png",
+      "hashes": {
+        "lr": "b104ef8342b3014b4e4e6e857ad73f7fd4df2723ee5ffe92823bba5ac0068507",
+        "gt": "33def2b1e48e75fa0aae550997aeb81c5107c68cb27ec91367aad898b57771b7",
+        "reference": "5320bdc45300c61d8aea831d419416a00516be79c9c33d7e50f5d385c1bb4d8a"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_026.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_026.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_026.png",
+      "reference": "datasets/references/Urban100/img_026.png",
+      "hashes": {
+        "lr": "ad61706ddb32ac81789341f8332a813caa6d3d36a0339334ff2cd45e14e230da",
+        "gt": "7f89168719760b45f388571d0b2ffd0c349cbaa92cc153c9f34faa10fe15f6b3",
+        "reference": "b61fdbdb3dea440e3984f74aaae31f4e511ab18ae935444abd31d874719b6abb"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_027.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_027.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_027.png",
+      "reference": "datasets/references/Urban100/img_027.png",
+      "hashes": {
+        "lr": "0b7172d6effc48116a2809b3e21a20e87a45f73fb30d8a863a337a702ad6bf7b",
+        "gt": "1f68fce3d85ff8b9102c0dcb17e67b3203e4f4ce051f443d618371ff5bb3522b",
+        "reference": "4797f85ee3632876b331fca61b43c5d868da1c8408558edfbf3caf9b0fb5fa9e"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_028.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_028.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_028.png",
+      "reference": "datasets/references/Urban100/img_028.png",
+      "hashes": {
+        "lr": "41e8c88d89015c67782c818548e56abbaed1b09f80c2da2cc18b44e9a5ef07df",
+        "gt": "3e3ab91b6faf8e6fc3d3be18cf113020300bab19362ee91fcc5a45cc598b392d",
+        "reference": "c00cd27015985f392dd8b9849da5dcb710c8a8e31fe8ca3a41efb4b3ce9f97b5"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_029.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_029.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_029.png",
+      "reference": "datasets/references/Urban100/img_029.png",
+      "hashes": {
+        "lr": "fe5ecd51b845b471cf5d17cdfe80ed9c694aa21e2e1d9bfaa2c9a9ee40a7734f",
+        "gt": "38db05fad751b6f773bebf74506e54bd425d454bf49d69c62d06f0c79901805b",
+        "reference": "df71dd247350de8e9fddc94c59ca9e1f82c5e1fa3b6818a5dd7b43d7c233015f"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_030.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_030.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_030.png",
+      "reference": "datasets/references/Urban100/img_030.png",
+      "hashes": {
+        "lr": "4e3f640ff5e3d25d167e082fdedc9db22508008f43a562af57602218220ee32a",
+        "gt": "8e938f82e2b52311d450a5fea97533f406ed1b744a20b19bc307ac5c38303fae",
+        "reference": "d1e7862c12a321d7e4c14d2ceb87cdf7b57bae4cf91f3eb038a15caa487e7a07"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_031.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_031.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_031.png",
+      "reference": "datasets/references/Urban100/img_031.png",
+      "hashes": {
+        "lr": "f69e62681250b96c4fa896b7d325d0e51de9e18e25c9468e2e0b3e9177fa187d",
+        "gt": "d9c8541971a69748b3184e79af008792c4404b225d61f53135beb1176947e6d4",
+        "reference": "d079a0868b0a0c820aab65f59b66cd2b75547b64732c47febc0db515748fbec6"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_032.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_032.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_032.png",
+      "reference": "datasets/references/Urban100/img_032.png",
+      "hashes": {
+        "lr": "ff28752e7ae1203cb5bb5eddd81acc354b1e238f17e51cd88f2233b78c0dfea6",
+        "gt": "9bae234ca8bfc9f6461509f54426815968fb35882be4c3e711e59e128ad24fd5",
+        "reference": "625e0ecd7f73bdbf85d9bc6c90e691fd0a032593ab5bb09a42fcc751e969ed87"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_033.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_033.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_033.png",
+      "reference": "datasets/references/Urban100/img_033.png",
+      "hashes": {
+        "lr": "d55e53260d4204d24079c4b97d2763166b07da0995f055fd5c76d4191b669bcb",
+        "gt": "13b895d9e393c1f6f3039a1103bbf0827fd2d1db9dd5e3c5092d16ab216d7141",
+        "reference": "6602380c6f04c35963ac6bc012e806ecbd340a571463d00770391d028eaca99f"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_034.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_034.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_034.png",
+      "reference": "datasets/references/Urban100/img_034.png",
+      "hashes": {
+        "lr": "6cca43bf70b501915bc554fefdb11607b76899796dbf4ba33c0762a035b9f026",
+        "gt": "e10e24fd61e69780bef342ffdfd1ed3b8fbd955927764718319fd856401a2122",
+        "reference": "78103ff76b9e08b946bdc4b075cbf573121a3817665c698eb030569cd40db454"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_035.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_035.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_035.png",
+      "reference": "datasets/references/Urban100/img_035.png",
+      "hashes": {
+        "lr": "f950efe4d6ad5ca8b9dfd373f22f645c89d8567907a88943ea190fbe837faec0",
+        "gt": "184fd2d69749dc650855a0b58184bbaee2b274e520826a56d1d4f680008d383f",
+        "reference": "e3b9f4bcb6e7597d0be0df75d61663f89cf45b5480eb87d788baad5048fabb67"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_036.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_036.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_036.png",
+      "reference": "datasets/references/Urban100/img_036.png",
+      "hashes": {
+        "lr": "61f6f31350f41a0f8fbb0ccfcb390f117cbfb0cf420ed99704c7f18236b64709",
+        "gt": "fd6fe8ad4e0fdf29de6a54366633d5660c229af632b0ad0a24781e5f78bd1043",
+        "reference": "bf410a8c012182098b12534d7182f1203f228072a6b74550407bad0cda77b361"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_037.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_037.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_037.png",
+      "reference": "datasets/references/Urban100/img_037.png",
+      "hashes": {
+        "lr": "b3fc622251d5690f182502bf0aca3af2948470f9a60a6c6ddd7c157df4f62945",
+        "gt": "acc412301646a7d1451a598ebee8d224087b2720db0bdac68dee1c210c855ab1",
+        "reference": "6162108263e8415acc332a5fec919ab070cc891ad54ca25812e296cac9352886"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_038.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_038.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_038.png",
+      "reference": "datasets/references/Urban100/img_038.png",
+      "hashes": {
+        "lr": "8ff48e0a00ad132351f0eac78db425cb5bd2b49078ddc7486656c6742aa0d3a6",
+        "gt": "1e930c7749f69109a29e8312c82a7ac199d021567f726399dfb9f827a1b33ab3",
+        "reference": "aa4814b0c9e259fb084b9f67de35dcaf42ab943ee47f1515c26d2e9f5644ab77"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_039.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_039.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_039.png",
+      "reference": "datasets/references/Urban100/img_039.png",
+      "hashes": {
+        "lr": "1c0313b33dc62f371e121bbe87726a3e618b2f172fa8bb0a4e336981651ec985",
+        "gt": "fd603c80549d87302836169f804f2b3263a721b639447e5b67ac4f8f02260000",
+        "reference": "6f607cc92e9919496335c074db659e267b068f0d3f35b1e1cb3c42dda54549c4"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_040.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_040.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_040.png",
+      "reference": "datasets/references/Urban100/img_040.png",
+      "hashes": {
+        "lr": "2167239189b56a2cc9535a623e566bad7a34b199c84ddba548a31f7e0532dd9d",
+        "gt": "565fa0182a422cfff4ed90c353324ed0d4dd9ae540bd33eb8a82f8b66bf1ffc9",
+        "reference": "2755125c62dd9cf41d7af81acf72a733a1c38f60cac07060d92ea2b14ced1fe8"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_041.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_041.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_041.png",
+      "reference": "datasets/references/Urban100/img_041.png",
+      "hashes": {
+        "lr": "f9d5a11e354cf83035e62167ba509071dddd0668671e34e8609af67c302c8852",
+        "gt": "9bea5ac5c1d24465f2a72ff683c73ddd7fc7d32173cb05e06859358521ec0c68",
+        "reference": "6dd66c04887709ecd7a3251bb37b6b5e223b048325ec63460e86c326ed9313bf"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_042.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_042.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_042.png",
+      "reference": "datasets/references/Urban100/img_042.png",
+      "hashes": {
+        "lr": "b1eb5b49df9e107ea6ea32bf28a706701726151efbfbd08954af50ef9af5fa4c",
+        "gt": "825d5fe0d2bf39dd8f59c3ff66b69fd8e998ff9a552f1f7a1f3729efb170c3d7",
+        "reference": "089032e7d2174d2ff5c85158d5668c550493c9bbc51ad4b649914793bbbc893d"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_043.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_043.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_043.png",
+      "reference": "datasets/references/Urban100/img_043.png",
+      "hashes": {
+        "lr": "ed0e4b9ede3200f029a3e1017aeb334f75f9832248cfe8c8f57af62f9d1382ba",
+        "gt": "dd4111dd3a8f8dbeaf80a13466ada25bb5f59c5dcd02ae330c154c88a2bd480b",
+        "reference": "8260fcf0b03c1dde065aa7f101f70b232faede1b344e8cc4780aafcdf5f509cc"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_044.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_044.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_044.png",
+      "reference": "datasets/references/Urban100/img_044.png",
+      "hashes": {
+        "lr": "7cb61560812150d6330f78e6e54d32ae9d9f06c4c5d46a6488a0fc9eb919b984",
+        "gt": "2ec7a0d1dab45d3ca4173515b5c62e5cdfda82a8bbc1191cb7c0fbbf027f4b85",
+        "reference": "a19346982a8528a7eb85a823f564252e334e041534442d12dbcae4024810fa6f"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_045.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_045.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_045.png",
+      "reference": "datasets/references/Urban100/img_045.png",
+      "hashes": {
+        "lr": "b74feda35c4d4b7ff57b6e9b95908938524c59982a5cfefe0aecf36116b979d2",
+        "gt": "37e0fb45ac0a6372695f0519ab63f909a6478134ba022ff2079f84c9bef368ee",
+        "reference": "bfd0b1fb47fb8a5d932eebadf2a4541d38d36544dadb1863cb28e88ea80b1c58"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_046.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_046.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_046.png",
+      "reference": "datasets/references/Urban100/img_046.png",
+      "hashes": {
+        "lr": "4c6a44d5dc9f6cda6fa121359ad2e4afd6ba6abfbfa347b2a405d52572752deb",
+        "gt": "7719c09bd17acd36ae5bb8a10188386b479a88258f9c4ed434c75581ecdb1f0f",
+        "reference": "d5ce00a67f043e55edc16ae69228d7d4535d7540355e6ac75c67f2ac18ee5c89"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_047.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_047.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_047.png",
+      "reference": "datasets/references/Urban100/img_047.png",
+      "hashes": {
+        "lr": "018f2a904948d053e09c9da9ca7310825295e9e31e3f68cfbf431a4c775d056a",
+        "gt": "4c017d333bb73ea9c945a40eb621ba12eddfa084c5a4c913b2894ef4b3a7130b",
+        "reference": "f96fe3daa9839e826dc8de02af31bf87e57ba5129e81652f5a62b2a4807d761c"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_048.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_048.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_048.png",
+      "reference": "datasets/references/Urban100/img_048.png",
+      "hashes": {
+        "lr": "3f7655595d1fd6f3da40251c13d28322ca60c3aa7f3fb14dbadde75d9af20a13",
+        "gt": "39cd8320b8d87d446f040430f8293f0d90fe7ce2b51560a6942886e5032feed0",
+        "reference": "046dd1d350f5a8cdb7ea8275b7f4fbe102bc81b20112587b8313e3687b0cf907"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_049.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_049.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_049.png",
+      "reference": "datasets/references/Urban100/img_049.png",
+      "hashes": {
+        "lr": "0ca52ce27dc3e6dce4f8769a3e6279108002a44f860042ddd13c5ab26eeedbd8",
+        "gt": "e42b9ac1965e1b578206dc3acd9313fbdde43683f0168c880aeb67022845fce9",
+        "reference": "68eb492dea7231d1d43e24b691817e7f6d4bd249aa089647b5fa657d378c43b1"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_050.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_050.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_050.png",
+      "reference": "datasets/references/Urban100/img_050.png",
+      "hashes": {
+        "lr": "ff2d964f979dd5e1f256e748615cd1fff71f5ea3c83aa39bd11ff70d4b8b6912",
+        "gt": "99dbae436de97c187371c788df3a8aa5916f7deb272ddce87b1c7aadaf75587b",
+        "reference": "8457b868723e200e3b910d040c983213d4a999405a356696c8e283540e21c3c7"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_051.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_051.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_051.png",
+      "reference": "datasets/references/Urban100/img_051.png",
+      "hashes": {
+        "lr": "17cbcfdf2eed52f62a6c541cd1da8b2612104e365f4438dc7885946909e70f9f",
+        "gt": "dd2ce67dc387e9d3296767fda2ad9fa88049e8cb6260e8b6442bc899a63b4300",
+        "reference": "4d3496f9a64c6559a353e1b0bc3c95c959246a2f14ebf87a73e317971f0e29f0"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_052.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_052.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_052.png",
+      "reference": "datasets/references/Urban100/img_052.png",
+      "hashes": {
+        "lr": "0eb5c4efa520a60d4874473117a2ed65bd29e3eecddb99e90dfb308fd9b93b6c",
+        "gt": "69571f8b913e09dba52d74c87f60771d4a4c9bf45160771df034ec676ecc01c0",
+        "reference": "7beaf439c8117804eaaf9e61e22cb681bf513f616e2ce905a901a0034fdbe4bc"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_053.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_053.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_053.png",
+      "reference": "datasets/references/Urban100/img_053.png",
+      "hashes": {
+        "lr": "8038323e98841f73e60299f325426d144be41f746cb19def53b3a23997f162b0",
+        "gt": "5d7f7bb7f8f6878699b71527c713c3976e6967f8d1f10cb763d3ceb2ea4f3c47",
+        "reference": "ee1f97cf23a02d8846013947c92206991277e7867df162dc33a29fdcaf686202"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_054.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_054.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_054.png",
+      "reference": "datasets/references/Urban100/img_054.png",
+      "hashes": {
+        "lr": "1262c090348829884f1871d435290e7aa6ad0f0284af08fac4054360bc09eb13",
+        "gt": "70ff7c69bd8d2ddd4fc1e760ffe9a91b4a3c45e0b53b805a218cffc7bd696151",
+        "reference": "9795112f23b5a3b4c92ef45c4edfc083dbcd27f3f17714c62be7c92ac7a61730"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_055.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_055.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_055.png",
+      "reference": "datasets/references/Urban100/img_055.png",
+      "hashes": {
+        "lr": "130e732e8d94f363b6346ca8e98aeb0dff1c1f7e67d3c00227cd5ca5db07c651",
+        "gt": "a3ecf3b50b2866e3643426d539a0d5fd4bd49df8753cdd85c1482d4c5fbb3c1b",
+        "reference": "502eb6a53718723044b71841f83ca9bc53bb73e0ab7127c68d727c9e50eb5eb0"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_056.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_056.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_056.png",
+      "reference": "datasets/references/Urban100/img_056.png",
+      "hashes": {
+        "lr": "7659f56df7701ee65612d5bec1874b757c03481874f1d3b91b777f3698d8c437",
+        "gt": "bd7ac6675c131cb7a9d3483ceb88f7f2aa9cb152a01737e0f243ae35aa725afe",
+        "reference": "e096ac52bd64f85dd3ae7fc400b7ffc651a88bef871fc06b61541e65c66a5aed"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_057.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_057.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_057.png",
+      "reference": "datasets/references/Urban100/img_057.png",
+      "hashes": {
+        "lr": "a9f3fc7e2a953f8822dfc02fa9f7c23376b5dc953700813f170f7b2650e9afae",
+        "gt": "5a4bad32d52464b46a5cd6d0604c5490fca424e0c9404c2001c07b90c12c3d6a",
+        "reference": "e94cac11424b587f9df8add0e2f720aeeb5a87cea425d62669a6adf72b0bec92"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_058.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_058.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_058.png",
+      "reference": "datasets/references/Urban100/img_058.png",
+      "hashes": {
+        "lr": "cecd5ccbd05c27dcef0dfef2a8082f8935a5d3d4bbb828a71f6210c2578ea4ac",
+        "gt": "9e2421461a94d5525948b777ae21d2973256a4751b4e5e9663e3a208c1fcfd42",
+        "reference": "46e10623ae44caf2aee84151e1056e7a635f64632405df48084b17ab299a7fcb"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_059.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_059.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_059.png",
+      "reference": "datasets/references/Urban100/img_059.png",
+      "hashes": {
+        "lr": "04d8b9fb4ce9830992f5fd5b960820fee8db1913a851eb5ae02f7ab4ede2ba6e",
+        "gt": "efd9bd4d556867a3f62f6aaef580db6c2852599182902b50b09eb3aa6ad05f5b",
+        "reference": "ff9b5b04c5371755c464d62ed91420f8b2303e7bd72ba9fe54f49e4d5476c48e"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_060.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_060.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_060.png",
+      "reference": "datasets/references/Urban100/img_060.png",
+      "hashes": {
+        "lr": "7af174920ed1001e8bdc5b908f52a2413c0e478516199b2d3155c7897c534bb9",
+        "gt": "1b1e9c69d81a0fc67e112336416caf3903bc35d53acc5fc4d667c705d7e535d2",
+        "reference": "48d346781da6561a43a9431bb4c6e4336542b8d005e821ce268b6513f188b6f1"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_061.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_061.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_061.png",
+      "reference": "datasets/references/Urban100/img_061.png",
+      "hashes": {
+        "lr": "554785e45e05ee6ab5c575ce69c83a27ae04ee1659a12ea0703ed44f263f913f",
+        "gt": "d58f4c147d660b8a9b3a74c308966e7151547442dfa47b94d0f6e560ee14605e",
+        "reference": "bfa38481b6c230521a19361de6615f232e3984f3a7a7fc6ae8b7f181069e2661"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_062.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_062.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_062.png",
+      "reference": "datasets/references/Urban100/img_062.png",
+      "hashes": {
+        "lr": "a18e2ce0a342fec7172e7861c0a170c500fc6b858639b2cfd784502b1e818ad0",
+        "gt": "078e4dab5883641ef67f4ee0097b40fbb48ea5552c9aebf75f6b1b1321f78118",
+        "reference": "823e22b29488495271fd498118c3b439af4cb49a73491d34e921afb91733b147"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_063.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_063.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_063.png",
+      "reference": "datasets/references/Urban100/img_063.png",
+      "hashes": {
+        "lr": "1543ced70f11b2e320240ca6071cf9e29d12f152c40f6c98cacf3c24fe31b1dc",
+        "gt": "f70733bd4142326d969e1aa8a8c1b21e4f1b4f537f26642fdf8e512da8871a65",
+        "reference": "62d84ce4a40816ed8fd61713cf0f45795c3be8753238929160e7b3c4fb21ffc1"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_064.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_064.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_064.png",
+      "reference": "datasets/references/Urban100/img_064.png",
+      "hashes": {
+        "lr": "79ae568fb948d9fe1091e2b38a5b1653e793e49000151f2c1e8e78bd17d5020d",
+        "gt": "b57b5047b68e00337fb856be39a93564a515fe62ef46dea2a08514b799e3dd6b",
+        "reference": "301388d2aebf5974fca8be52b70b0df3955b527573962b26661e416c440a0ac9"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_065.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_065.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_065.png",
+      "reference": "datasets/references/Urban100/img_065.png",
+      "hashes": {
+        "lr": "beca61011467fd616f00cc1e687feb9c57a435186af5629e2c1ec02f871ba362",
+        "gt": "ed8a3b5840f260e9512f99068780f3a977150c04e3026ba6f290484f10c31b32",
+        "reference": "a3db753e2934d1eb5a174b8e2de7c7dc92f2aadc2d1f0283c1cb83e1faf08182"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_066.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_066.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_066.png",
+      "reference": "datasets/references/Urban100/img_066.png",
+      "hashes": {
+        "lr": "9f7e4d21476383b149fc3583df0c4a7363e18968e4ff2814b2062ff0009aa60b",
+        "gt": "48e40043aaecbe7ae13a7bba3c78a9e04886d09d37707719d3b981054da000fb",
+        "reference": "11a9931a1feda23ba427f0e4e362310ec276ea28042e0f271744fe5673901f38"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_067.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_067.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_067.png",
+      "reference": "datasets/references/Urban100/img_067.png",
+      "hashes": {
+        "lr": "3d55bacce4d533cc9750027f38c25dcc8422125ee9ac522eab7ddb077507df8e",
+        "gt": "aff18d8afdab96d9a251a012f1d460982d6f6514b53a5ffad6d870d5992614cc",
+        "reference": "c867deed113e1e4a4b86db1836a285081379d6e7c22b922d07a0ed0bde438fd2"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_068.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_068.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_068.png",
+      "reference": "datasets/references/Urban100/img_068.png",
+      "hashes": {
+        "lr": "6adfc681a2f78750a7c42a72b46fa17b16af7dd70be0f2093724f32d7c368182",
+        "gt": "0c8c1a274e2906334d7e891f9304ab766f2137b8b3ff5efbe6106e2ba271d534",
+        "reference": "06f5c4f18b61665b522c1eda5693b0f4a451a303d56a0fd1ed83e7a662da7ad3"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_069.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_069.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_069.png",
+      "reference": "datasets/references/Urban100/img_069.png",
+      "hashes": {
+        "lr": "93fa71fc3849a3b1798e3d3227bd8dc4cfec2e2c85ebe3a99d28098a0d8aff8d",
+        "gt": "88e3922b23c8d583fd5ea532cf313b61baf8ad53294e9b2a7e46c229c414fd2f",
+        "reference": "756e3232fc2eaf40c40a1865294a991d88712295720a3e16c194fd480a26bc3c"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_070.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_070.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_070.png",
+      "reference": "datasets/references/Urban100/img_070.png",
+      "hashes": {
+        "lr": "e6d8861e7df224d25c74d4075510b82e089a438480cca1243f940e47bee69a52",
+        "gt": "364c661cbe853a77a9e9583365c246ab30a2be2fe498d88973876c338aba1a77",
+        "reference": "348de51d2134106213a5835597afebacb01c0e34b3dcae55a625216829c8159e"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_071.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_071.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_071.png",
+      "reference": "datasets/references/Urban100/img_071.png",
+      "hashes": {
+        "lr": "9c3d0c3d5fc59b9fd5d6e9e96ad0f9f84cf4d9cfdaa676ba264492042874bb18",
+        "gt": "7c828c96ed88c1ae880cebc794f65533f18b3587c0b8b79272631572533ac8c2",
+        "reference": "03f607aad3e1ed490c6e2a79a9e25ad74db97c098991510fb594be61d2ebfba5"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_072.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_072.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_072.png",
+      "reference": "datasets/references/Urban100/img_072.png",
+      "hashes": {
+        "lr": "adae485c88cb63cb2d64ee58344f189783cfe487dac5113854fe50f1ca1bcb0e",
+        "gt": "322cb0eab6bec784eaa64732129541ce6edc11746b6d3a059722dd28f0769056",
+        "reference": "e0de0a11e1b9c5706a3bba21bfae26fa4abc7c34d3447688b1ddcb3f373e7ce1"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_073.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_073.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_073.png",
+      "reference": "datasets/references/Urban100/img_073.png",
+      "hashes": {
+        "lr": "af3997ff473fd515c088ef7cd2953fdc322f54afdb33d953a0b0d937c647318f",
+        "gt": "1da7a91b159d23b6932fa29f71832c801f101a70e7555f194f5174ade9d75bdf",
+        "reference": "3f3a3e46a80692cb6f5adfe7e07081b59829928339b61bcb4f4c076a1add1c0f"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_074.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_074.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_074.png",
+      "reference": "datasets/references/Urban100/img_074.png",
+      "hashes": {
+        "lr": "bc8515ee787034e80db4b1911e12631eb6a1fdc24ccee24f189ea5b85cfb1a98",
+        "gt": "3d1d42ac816192c68de3f8c75da214a486fd11ca183ea984641f1a3370a9e035",
+        "reference": "f2e451646d9f6848a62f368c7908556e75db98ad3c933fa7797a0d0845df318a"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_075.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_075.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_075.png",
+      "reference": "datasets/references/Urban100/img_075.png",
+      "hashes": {
+        "lr": "dfee9672cecc0da2c6195c47b8f9e9fa0cb80391bac51b141fbd91f728c4dfd1",
+        "gt": "bae72b60ccb3539c315d72a74cced224261618511d72de421018860c046a0d8c",
+        "reference": "7b5cc3abf96b64d69d0fbc9180b8b0449bcbd2ade63254ff9182cf9685fd9c8c"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_076.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_076.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_076.png",
+      "reference": "datasets/references/Urban100/img_076.png",
+      "hashes": {
+        "lr": "ea4dd10f9e637962d10d28abd606894dece0375c7ffdd134f1e8fd1174234b54",
+        "gt": "ed48a2715157494ce836419aaf30926a7064210e4e18e380bcb45bc1e98664b9",
+        "reference": "c031703b14ecce30f1020913f6570c1ce01138c80fb55a5a7882a1a4bc8043a1"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_077.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_077.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_077.png",
+      "reference": "datasets/references/Urban100/img_077.png",
+      "hashes": {
+        "lr": "da17dc3f9f8d0be2847e468afe01f6400cd5a7b091613ce4b5c97a3285f9361d",
+        "gt": "6da7172156a79089edbb4087c4698245568bc721327e0dc5abbe81a6b047dfd7",
+        "reference": "ab4f03e81dfa74e0c2ce03ff646c91eaeb1d5f170feac3a18d981679cc5bbe3b"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_078.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_078.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_078.png",
+      "reference": "datasets/references/Urban100/img_078.png",
+      "hashes": {
+        "lr": "89363720dca9e9890bd3791c9dcfe5cfd3b4077b6b06a48c8336e8c045158f79",
+        "gt": "63784decb6cc1eaa1a038134192cc330635d5d31ab97b43fd089cdf1e1e85c91",
+        "reference": "920149428b03d629fe1eba305a9ce10fc81df1b9d56ff94965fad983345bb739"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_079.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_079.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_079.png",
+      "reference": "datasets/references/Urban100/img_079.png",
+      "hashes": {
+        "lr": "954f1cd2550a6ac24cc51396877d0d89779344f5785f7016ab6e658ffb350ab7",
+        "gt": "52fbe301654a693fbdcec31169b837552d4df6dbf81536c8d70d75e40f8acabd",
+        "reference": "3d2edf8b036dd996d00a572cfa06bb0f8681f19b0772a440fb3127053a3046d5"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_080.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_080.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_080.png",
+      "reference": "datasets/references/Urban100/img_080.png",
+      "hashes": {
+        "lr": "118742d27aec49076b63bdfe2401ec9d1fce208f6329ed71d43852bebbf7316f",
+        "gt": "f6dee2b6105657187174040d972f3b78a89296071c0618d9eccac7be87c472b9",
+        "reference": "3a409181ae6011690ccbf9fb7827b06a881840095997cc67d5a4f6e2cc8a94bc"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_081.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_081.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_081.png",
+      "reference": "datasets/references/Urban100/img_081.png",
+      "hashes": {
+        "lr": "f1ae3ec00214f73694538032b360295920ca43490cb1bd60987069406ebdc2b7",
+        "gt": "f36b49d23d9bb206f8c3ec537b57bd44ed008f3f632706ac02eba73e175fa3d0",
+        "reference": "490742905ee9e269a0a1dd908d632bcc18a3b01748d8ad1963e8c0aeb6543e21"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_082.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_082.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_082.png",
+      "reference": "datasets/references/Urban100/img_082.png",
+      "hashes": {
+        "lr": "0005079eb9aed0d10ee620783a011a1e39abb3d4e85905a80bb5820f3a2bbba6",
+        "gt": "936e9fde66edec069168b80be5edb02715ba8e4dc4762feff0e895b38e8e4ce2",
+        "reference": "d551520da3331fb951244cdc9a257d30095e6c64af9fb7cc9d108fcd97b5b744"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_083.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_083.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_083.png",
+      "reference": "datasets/references/Urban100/img_083.png",
+      "hashes": {
+        "lr": "120f024d1fa2ad717fe582f3c91d658ece2032c602eb44b3af528b6b50292c83",
+        "gt": "b11dbf8def01258e730f753d00309965d824c62807458fd200ca4612321aa2db",
+        "reference": "628a3108963bb29ce326f723e3170cfe4cca64421821f138c32ecd96facb7c22"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_084.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_084.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_084.png",
+      "reference": "datasets/references/Urban100/img_084.png",
+      "hashes": {
+        "lr": "f38c824b4a43d4540fa25ed6036f9e8996f15713f310e9216399ade5c761461d",
+        "gt": "30d0c6072b7d106f4ec858e484be8ea096a0ddbd6d6392922c5fc5d899905446",
+        "reference": "3ad6ba4b3e8179d7bdd783d0c071bea949b32d654a337a253fb67db827915778"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_085.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_085.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_085.png",
+      "reference": "datasets/references/Urban100/img_085.png",
+      "hashes": {
+        "lr": "c18d3d04ad0056decfb24aafc8b1c745cc9a109921684bb9f6615227b528dc61",
+        "gt": "8fc12215f5824b99f7996d15e09103e1af16188fbee50ddf5ee0892ebf0f459e",
+        "reference": "84f524eee456a5685393e8c3185a00b5c6e51db7ff0ab9768c18965207e20d19"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_086.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_086.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_086.png",
+      "reference": "datasets/references/Urban100/img_086.png",
+      "hashes": {
+        "lr": "233bf18403af043313debb857379f4cef7ab89fdf06c28fe9638400c21e6c1a6",
+        "gt": "d135b4c8cf3a4428625ea49c37b9ec7c08c7031617f156de82c97163d0317b3a",
+        "reference": "5eae94faa53a48a5e9a5e71ae7ef798d3c63b35acbd0ea30d6cc21d6a96f40b3"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_087.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_087.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_087.png",
+      "reference": "datasets/references/Urban100/img_087.png",
+      "hashes": {
+        "lr": "3cbd1c79860ad8d63ca4e21714169f0dc2455cc2fe42325a6a3ed6206887de56",
+        "gt": "0716f8750cdcbad96423072e0d156c109796911196bab162ce28e1169ce88185",
+        "reference": "32593ec96f4acb7311a9b6f4a46cc1c37bad7dfdf67cde11eccac05728126c80"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_088.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_088.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_088.png",
+      "reference": "datasets/references/Urban100/img_088.png",
+      "hashes": {
+        "lr": "b08f74a682cedb3d47a522348c554e5f8c3d6f393e59236d91cefa9547823f70",
+        "gt": "4a18490d388f738966b777ff91be6afa699e42b3199a9d71c8c479ff87db2421",
+        "reference": "ae94797007026247e891cf1c216932b000bf0ba968f95a797a4c89b0181408f9"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_089.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_089.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_089.png",
+      "reference": "datasets/references/Urban100/img_089.png",
+      "hashes": {
+        "lr": "b0a3f5012126954115ab3e8ce1be5f0ebcc81ad4a38a07adbe230b5a30fa59c0",
+        "gt": "b5ecd14de994a8a3700a7ff273aade36b4010581d354e54c09a6cfe354d0441d",
+        "reference": "e51f7396485d313ab9c745680bf30260cb381fd4a39555a20a975faa8919e8f3"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_090.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_090.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_090.png",
+      "reference": "datasets/references/Urban100/img_090.png",
+      "hashes": {
+        "lr": "30ca76a707d412dcc0ef473894d539622542a2f21380418c3dcece78870e46b3",
+        "gt": "57e22535ab778040419b5c7c005d68efc196b4bcd0e8e58ffe97d2e98d34a982",
+        "reference": "f20bc970124cea632df650953b19c81fe2f058f88181ddf7259eb2f8f2ccac73"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_091.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_091.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_091.png",
+      "reference": "datasets/references/Urban100/img_091.png",
+      "hashes": {
+        "lr": "ee1a6f8a027f84f7f392f13c04163be4a3c7bed85a38f03ced8cb67f764d0ef9",
+        "gt": "2deb746649d1fe05a00c5de05b31abdfdd7d48be8259b002974f78ef87182524",
+        "reference": "d10313bf8782de60801a71b5dd774a6a4a7565885eb48933e88bdb99d258195a"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_092.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_092.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_092.png",
+      "reference": "datasets/references/Urban100/img_092.png",
+      "hashes": {
+        "lr": "1b85937bca79c9a94f5d70de9e5f91e9fe43b28133b42736ee1053cc682dca16",
+        "gt": "a3e1438320b93671885a1ac6424ff6e964109748e7e207fd0d594f06e2c2f42d",
+        "reference": "44c213ffcf8ac205180165a46187fbe6ec096e85d4d77197d14132b5a95140df"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_093.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_093.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_093.png",
+      "reference": "datasets/references/Urban100/img_093.png",
+      "hashes": {
+        "lr": "7831e30bcd0b2bfce270d3fc6d3820dfddc777ba255fb08a1d117a638ee697f7",
+        "gt": "378e0e49ab249f3dfc6c46f8e27c0b2761cf75a0b527411005e69680d5251df4",
+        "reference": "992b6b6e53deb447eb81ae70ed4e2a3c4e1890addf5f53a31d25517ca5e90d7c"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_094.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_094.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_094.png",
+      "reference": "datasets/references/Urban100/img_094.png",
+      "hashes": {
+        "lr": "4378dac6ef565d2218b73d9399ab0aa7f2258e3a2800f28e8c65ccb8a22d2e30",
+        "gt": "138b6c224bacc7a4375aa257c4d213e7f93c9f476ebe1534afd60d14e555b5c3",
+        "reference": "945df9451c2ea2166a85b4e51414769b9c271072a12c330bdcf9280acf32e9bb"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_095.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_095.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_095.png",
+      "reference": "datasets/references/Urban100/img_095.png",
+      "hashes": {
+        "lr": "511ab6fd6e377639c433c20eb45affe9c2e8f284e790e824e6a4c661c81d2bba",
+        "gt": "6416cc5bbdf9f0d612d98aaddab1f8a98ff6ddafec201799ca89647f79b88f4d",
+        "reference": "056b4a489d8eec7d009d3f3d92b7db6489137706cf47610de5dff820d0933220"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_096.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_096.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_096.png",
+      "reference": "datasets/references/Urban100/img_096.png",
+      "hashes": {
+        "lr": "39d2b47099a7bb56f988d1d2e5725c6341bf577cbb9eeed2880264e27b01b91a",
+        "gt": "7391c902e4a5a7546266bdca70c5ce928132a227491d3c91688b4d617bd66f93",
+        "reference": "f2f3b052df57e5e5978b0a2eedf49afbae6810d82ebe874cfd7208e5f6758ea3"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_097.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_097.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_097.png",
+      "reference": "datasets/references/Urban100/img_097.png",
+      "hashes": {
+        "lr": "667a94dea3de071ba040dec6e570a4358ad8151076d1cb3f32d9b34c1e6fa076",
+        "gt": "8ffc78b12dd06854c3c28ba8d7b7fc34a038059b1836e0c06e92fd2b8e849f5e",
+        "reference": "09b6be350b83eae7db4c6a4fb73be992b547855fc9f5d54333a7dcf3c8267497"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_098.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_098.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_098.png",
+      "reference": "datasets/references/Urban100/img_098.png",
+      "hashes": {
+        "lr": "959bee1d013f729ee242b3c4e7ec28960de1f80d666cbf30e68e9d65ff7103d3",
+        "gt": "97bbe2a24143a258a97368ce36ab48f2e4430e8765ec6cf51cecad50f482e603",
+        "reference": "76fa4977072a2261439d42e7ded65bf8d6621ae072534995cd508ea2988bd578"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_099.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_099.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_099.png",
+      "reference": "datasets/references/Urban100/img_099.png",
+      "hashes": {
+        "lr": "2a1df4f495e93b724c77797757c081d2f668a45a30f7d301ee453afa971c1d8b",
+        "gt": "22477f5eb9af4479aae1f988ce421572d65b6d8e1aff4824336a41169e19d801",
+        "reference": "7b20e7a7268e6828b10455c8242328e5d3eab2bc238e74f368604e2116fdbf28"
+      }
+    },
+    {
+      "dataset": "Urban100",
+      "name": "img_100.png",
+      "lr": "datasets/TestDataSR/LR/LRBI/Urban100/x4/img_100.png",
+      "gt": "datasets/TestDataSR/HR/Urban100/x4/img_100.png",
+      "reference": "datasets/references/Urban100/img_100.png",
+      "hashes": {
+        "lr": "f766efb09dcd4753dfb735317ca1093811821ad53ca3da0e3874f78c12d5194c",
+        "gt": "2a64511c4a2a596f9b1f50fd90a2d9613bf94f4647bcedc66e1ee170d4ac4d7a",
+        "reference": "ef131212911e4c9ca6ec37c4970eb802381a5bb988fa25dc350c3752181ca1ce"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dg-pft"
+version = "1.0.0"
+description = "Diffusion-Guided Progressive Focused Transformer for 4x image super-resolution"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+
+[tool.setuptools.packages.find]
+include = ["dg_pft*", "basicsr*"]

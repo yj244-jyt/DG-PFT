@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the PFT and SinSR papers listed in README.md, and this software when using DG-PFT."
+type: software
+title: "Diffusion-Guided Progressive Focused Transformer"
+authors:
+  - family-names: Jin
+    given-names: Yitian
+repository-code: "https://github.com/yj244-jyt/DG-PFT"
+url: "https://github.com/yj244-jyt/DG-PFT"
+version: 1.0.0
+license: Apache-2.0

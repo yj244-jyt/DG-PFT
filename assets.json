@@ -1,0 +1,60 @@
+{
+  "release": "v1.0.0",
+  "repository": "yj244-jyt/DG-PFT",
+  "assets": [
+    {
+      "name": "dg_pft_x4_50k.pth",
+      "path": "checkpoints/dg_pft_x4_50k.pth",
+      "group": "weights",
+      "archive": false,
+      "bytes": 23714959,
+      "sha256": "1c39a56ec622afb7d357d929e8251592cca64ce83019c7f98373fd5373ceb9f6",
+      "url": "https://github.com/yj244-jyt/DG-PFT/releases/download/v1.0.0/dg_pft_x4_50k.pth"
+    },
+    {
+      "name": "pft_x4_50k.pth",
+      "path": "checkpoints/pft_x4_50k.pth",
+      "group": "weights",
+      "archive": false,
+      "bytes": 23466699,
+      "sha256": "f3d32f6d162bbeeb0df66acd8b615918d1a7e723e56fcb204bd3a4bd07d2f6a9",
+      "url": "https://github.com/yj244-jyt/DG-PFT/releases/download/v1.0.0/pft_x4_50k.pth"
+    },
+    {
+      "name": "SinSR_v2.pth",
+      "path": "checkpoints/SinSR_v2.pth",
+      "group": "weights",
+      "archive": false,
+      "bytes": 477952818,
+      "sha256": "80cac041310cb479f62b2999e2bf9f1be50581c796db6e5800c8f9b000e0b541",
+      "url": "https://github.com/yj244-jyt/DG-PFT/releases/download/v1.0.0/SinSR_v2.pth"
+    },
+    {
+      "name": "autoencoder_vq_f4.pth",
+      "path": "checkpoints/autoencoder_vq_f4.pth",
+      "group": "weights",
+      "archive": false,
+      "bytes": 221364711,
+      "sha256": "e967eaa2c380152811c53e312990d6967a8a957c4f7590f19490ec72110b2889",
+      "url": "https://github.com/yj244-jyt/DG-PFT/releases/download/v1.0.0/autoencoder_vq_f4.pth"
+    },
+    {
+      "name": "test_datasets_x4.tar.gz",
+      "path": ".",
+      "group": "tests",
+      "archive": true,
+      "bytes": 180424153,
+      "sha256": "b8a61bd73cca84632c4a9a9f30d9ab3300ee24a1fe137c759024c955c3c80ae3",
+      "url": "https://github.com/yj244-jyt/DG-PFT/releases/download/v1.0.0/test_datasets_x4.tar.gz"
+    },
+    {
+      "name": "sinsr_v2_test_references.tar.gz",
+      "path": ".",
+      "group": "references",
+      "archive": true,
+      "bytes": 185591976,
+      "sha256": "9eb8df36bde270bed8f18a034a726e013026ece474c5b3a79b6b834096aae440",
+      "url": "https://github.com/yj244-jyt/DG-PFT/releases/download/v1.0.0/sinsr_v2_test_references.tar.gz"
+    }
+  ]
+}
