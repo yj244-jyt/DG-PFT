@@ -23,11 +23,14 @@ This repository provides the DG-PFT implementation, training and inference entry
 <img src="docs/assets/architecture.png" alt="DG-PFT architecture: frozen SinSR reference, trainable reference encoder, gated cross-attention, and progressive focused Transformer" width="680">
 </div>
 
-For LR input $x$, the frozen diffusion model produces $y_D=D(x)$. The shallow PFT features $F=E_s(x)$ query the encoded reference $R=E_r(\operatorname{stopgrad}(y_D))$ within local windows:
+For LR input $x$, the frozen diffusion model produces $y_D=D(x)$. The shallow PFT features $F=E_s(x)$ query the encoded reference $R=E_r(\mathrm{stopgrad}(y_D))$ within local windows:
 
 $$
-U = W_O\,\operatorname{Attention}\!\left(W_Q\operatorname{LN}(F),\;W_K\operatorname{LN}(R),\;W_V\operatorname{LN}(R)\right),
-\qquad F_{\mathrm{fused}}=F+\gamma U.
+U = W_O\mathrm{Attention}\left(W_Q\mathrm{LN}(F), W_K\mathrm{LN}(R), W_V\mathrm{LN}(R)\right).
+$$
+
+$$
+F_{\mathrm{fused}}=F+\gamma U.
 $$
 
 The fused features pass through the original progressive focused attention trunk and ×4 reconstruction head. The released model uses 52 feature channels, four attention heads, 8 × 8 fusion windows, and a learnable scalar initialized to $\gamma_0=0.25$.
